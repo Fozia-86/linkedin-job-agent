@@ -1,5 +1,43 @@
 [
   {
+    "timestamp": "2026-11-29 13:09 UTC",
+    "jobs": [
+      {
+        "title": "GCP AI Engineer - Agentic AI - Contract - London - Outside",
+        "company": "Method Resourcing",
+        "region": "International/Remote",
+        "score": 9,
+        "url": "https://www.adzuna.co.uk/jobs/land/ad/5960660940?se=7Jf6Cvbr8RGhsLOYro1gqg&utm_medium=api&utm_source=6d5208d3&v=1D7F62E2949DC6E9C6321B150C41B50BA94E5269",
+        "draft": null
+      },
+      {
+        "title": "Intern Credit Operations & Automation (f/m/x)",
+        "company": "Enpal",
+        "region": "International/Remote",
+        "score": 5,
+        "url": "https://www.arbeitnow.com/jobs/companies/enpal/intern-credit-operations-automation-berlin-462991",
+        "draft": null
+      },
+      {
+        "title": "Product Data Analyst - Midcore & Puzzle Games - Internship",
+        "company": "Voodoo",
+        "region": "International/Remote",
+        "score": 5,
+        "url": "https://www.arbeitnow.fr/jobs/companies/voodoo/product-data-analyst-midcore-puzzle-games-internship-paris-342759",
+        "draft": null
+      },
+      {
+        "title": "Founders Associate (w/m/d) - New Venture",
+        "company": "Enpal",
+        "region": "International/Remote",
+        "score": 4,
+        "url": "https://www.arbeitnow.com/jobs/companies/enpal/founders-associate-new-venture-berlin-450314",
+        "draft": null
+      }
+    ],
+    "connects": []
+  },
+  {
     "timestamp": "2026-11-28 19:22 UTC",
     "jobs": [
       {
@@ -262,52 +300,6 @@
         "region": "International/Remote",
         "score": 5,
         "url": "https://www.arbeitnow.ch/jobs/companies/bsi-software/remote-junior-cloud-operations-engineer-all-genders-ch-baar-288099",
-        "draft": null
-      }
-    ],
-    "connects": []
-  },
-  {
-    "timestamp": "2026-11-25 20:52 UTC",
-    "jobs": [
-      {
-        "title": "Product Engineer, AI (Junior to Mid-Level)",
-        "company": "PastaHR",
-        "region": "International/Remote",
-        "score": 7,
-        "url": "https://www.arbeitnow.ch/jobs/companies/pastahr/product-engineer-ai-junior-to-mid-level-zurich-200831",
-        "draft": null
-      },
-      {
-        "title": "Junior Ops Engineer - Apprenticeship (f/m/d)",
-        "company": "Decathlontechnology",
-        "region": "International/Remote",
-        "score": 6,
-        "url": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/junior-ops-engineer-apprenticeship-lille-btwin-village-nord-95960",
-        "draft": null
-      },
-      {
-        "title": "Business Development Intern (m/f/d) \u2013 Mandatory Internship",
-        "company": "JawBuddy",
-        "region": "International/Remote",
-        "score": 5,
-        "url": "https://www.arbeitnow.com/jobs/companies/jawbuddy/business-development-intern-mandatory-internship-leipzig-29517",
-        "draft": null
-      },
-      {
-        "title": "AI Engineer (m/w/d)",
-        "company": "Collaboration Betters The World GmbH",
-        "region": "International/Remote",
-        "score": 5,
-        "url": "https://www.arbeitnow.com/jobs/companies/collaboration-betters-the-world-gmbh/ai-engineer-munich-229989",
-        "draft": null
-      },
-      {
-        "title": "Marketing & CRM Executive (Graduate/Entry Level)",
-        "company": "Caddy Comps",
-        "region": "International/Remote",
-        "score": 5,
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/caddy-comps/marketing-crm-executive-graduate-entry-level-peterborough-35534",
         "draft": null
       }
     ],
