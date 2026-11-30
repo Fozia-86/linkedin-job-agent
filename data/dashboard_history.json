@@ -1,5 +1,51 @@
 [
   {
+    "timestamp": "2026-11-30 15:07 UTC",
+    "jobs": [
+      {
+        "title": "Data & AI Solutions Architect (GCP)",
+        "company": "International Business Solutions Consulting Limited",
+        "region": "International/Remote",
+        "score": 10,
+        "url": "https://www.adzuna.co.uk/jobs/details/5974397376?utm_medium=api&utm_source=6d5208d3",
+        "draft": null
+      },
+      {
+        "title": "Founder\u2019s Associate Werkstudent:in",
+        "company": "Northbound",
+        "region": "International/Remote",
+        "score": 6,
+        "url": "https://www.arbeitnow.com/jobs/companies/northbound/founders-associate-werkstudentin-berlin-164198",
+        "draft": null
+      },
+      {
+        "title": "Technical Support & DevOps Engineer",
+        "company": "Atfinity",
+        "region": "International/Remote",
+        "score": 6,
+        "url": "https://www.arbeitnow.ch/jobs/companies/atfinity/technical-support-devops-engineer-zurich-381466",
+        "draft": null
+      },
+      {
+        "title": "Systems & IT Engineer (w/m/d) 100%",
+        "company": "Papers AG",
+        "region": "International/Remote",
+        "score": 6,
+        "url": "https://www.arbeitnow.ch/jobs/companies/papers-ag/systems-it-engineer-100-zug-496853",
+        "draft": null
+      },
+      {
+        "title": "AI Platform Architect \u2013 GenAI, LLM &#38; Agentic AI",
+        "company": "PROSTAFF Schweiz GmbH",
+        "region": "International/Remote",
+        "score": 6,
+        "url": "https://www.arbeitnow.ch/jobs/companies/prostaff-schweiz-gmbh/ai-platform-architect-genai-llm-38-agentic-ai-bern-228862",
+        "draft": null
+      }
+    ],
+    "connects": []
+  },
+  {
     "timestamp": "2026-11-29 19:43 UTC",
     "jobs": [
       {
@@ -246,52 +292,6 @@
         "region": "International/Remote",
         "score": 4,
         "url": "https://www.arbeitnow.com/jobs/companies/chainguard/enterprise-account-executive-dach-171340",
-        "draft": null
-      }
-    ],
-    "connects": []
-  },
-  {
-    "timestamp": "2026-11-26 20:44 UTC",
-    "jobs": [
-      {
-        "title": "Senior Software & Cloud Engineer (H/F)",
-        "company": "ILLUIN Technology",
-        "region": "International/Remote",
-        "score": 8,
-        "url": "https://www.arbeitnow.fr/jobs/companies/illuin-technology/senior-software-cloud-engineer-h-f-puteaux-435091",
-        "draft": null
-      },
-      {
-        "title": "(Junior) IT Supporter - Helpdesk",
-        "company": "Coopers Group AG",
-        "region": "International/Remote",
-        "score": 6,
-        "url": "https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/junior-it-supporter-helpdesk-zurich-139063",
-        "draft": null
-      },
-      {
-        "title": "LBS Winter Intern",
-        "company": "Aptura",
-        "region": "International/Remote",
-        "score": 5,
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/aptura/lbs-winter-intern-london-306337",
-        "draft": null
-      },
-      {
-        "title": "Senior Backend Developer (Go) \u2014 Full Remote, European Timezones Only (UTC\u22121 to UTC+3)",
-        "company": "Jobtome",
-        "region": "International/Remote",
-        "score": 5,
-        "url": "https://www.arbeitnow.ch/jobs/companies/jobtome/senior-backend-developer-go-full-remote-european-timezones-only-utc1-to-utc3-mendrisio-337104",
-        "draft": null
-      },
-      {
-        "title": "Finance Operations Intern (m/f/d)",
-        "company": "Buena",
-        "region": "International/Remote",
-        "score": 4,
-        "url": "https://www.arbeitnow.com/jobs/companies/buena/finance-operations-intern-berlin-380546",
         "draft": null
       }
     ],
