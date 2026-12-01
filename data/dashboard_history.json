@@ -1,5 +1,51 @@
 [
   {
+    "timestamp": "2026-12-01 00:42 UTC",
+    "jobs": [
+      {
+        "title": "Cloud Engineer",
+        "company": "ITQ",
+        "region": "International/Remote",
+        "score": 6,
+        "url": "https://www.arbeitnow.nl/jobs/companies/itq/cloud-engineer-beverwijk-279054",
+        "draft": null
+      },
+      {
+        "title": "GCP Gemini AI Developer",
+        "company": "CoSourcing Partners",
+        "region": "International/Remote",
+        "score": 8,
+        "url": "https://www.adzuna.com/details/5805802547?utm_medium=api&utm_source=6d5208d3",
+        "draft": null
+      },
+      {
+        "title": "Senior / Principal AI Engineer, Agentic AI",
+        "company": "Northbound",
+        "region": "International/Remote",
+        "score": 5,
+        "url": "https://www.arbeitnow.com/jobs/companies/northbound/senior-principal-ai-engineer-agentic-ai-berlin-376182",
+        "draft": null
+      },
+      {
+        "title": "French Language & Communications Intern",
+        "company": "European Institute of Innovation, Entrepreneurship, and Technology",
+        "region": "International/Remote",
+        "score": 5,
+        "url": "https://www.arbeitnow.fr/jobs/companies/european-institute-of-innovation-entrepreneurship-and-technology/french-language-communications-intern-bagnolet-152881",
+        "draft": null
+      },
+      {
+        "title": "Energy Efficiency Engineer Intern",
+        "company": "Smart Impulse",
+        "region": "International/Remote",
+        "score": 5,
+        "url": "https://www.arbeitnow.fr/jobs/companies/smart-impulse/energy-efficiency-engineer-intern-paris-35698",
+        "draft": null
+      }
+    ],
+    "connects": []
+  },
+  {
     "timestamp": "2026-11-30 15:07 UTC",
     "jobs": [
       {
@@ -246,52 +292,6 @@
         "region": "International/Remote",
         "score": 5,
         "url": "https://www.arbeitnow.nl/jobs/companies/thermeleon-bv/marketing-ai-intern-rotterdam-244860",
-        "draft": null
-      }
-    ],
-    "connects": []
-  },
-  {
-    "timestamp": "2026-11-27 13:40 UTC",
-    "jobs": [
-      {
-        "title": "Junior Finance & Operations (m/f/d)",
-        "company": "GENUINE Beauty GmbH",
-        "region": "International/Remote",
-        "score": 5,
-        "url": "https://www.arbeitnow.com/jobs/companies/genuine-beauty-gmbh/junior-finance-operations-cologne-279924",
-        "draft": null
-      },
-      {
-        "title": "Game Developer - Midcore Games - Internship",
-        "company": "Voodoo",
-        "region": "International/Remote",
-        "score": 5,
-        "url": "https://www.arbeitnow.fr/jobs/companies/voodoo/game-developer-midcore-games-internship-paris-365864",
-        "draft": null
-      },
-      {
-        "title": "Systems and Digital Solutions Intern",
-        "company": "Global Survivors Fund",
-        "region": "International/Remote",
-        "score": 5,
-        "url": "https://www.arbeitnow.ch/jobs/companies/global-survivors-fund/remote-systems-and-digital-solutions-intern-geneva-98201",
-        "draft": null
-      },
-      {
-        "title": "Kubernetes - GCP",
-        "company": "Infosys",
-        "region": "International/Remote",
-        "score": 7,
-        "url": "https://www.adzuna.co.uk/jobs/details/5210486781?utm_medium=api&utm_source=6d5208d3",
-        "draft": null
-      },
-      {
-        "title": "Enterprise Account Executive - DACH",
-        "company": "chainguard",
-        "region": "International/Remote",
-        "score": 4,
-        "url": "https://www.arbeitnow.com/jobs/companies/chainguard/enterprise-account-executive-dach-171340",
         "draft": null
       }
     ],
