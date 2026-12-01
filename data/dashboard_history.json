@@ -1,5 +1,51 @@
 [
   {
+    "timestamp": "2026-12-01 22:25 UTC",
+    "jobs": [
+      {
+        "title": "AI Enablement Intern",
+        "company": "Dufour Aerospace",
+        "region": "International/Remote",
+        "score": 6,
+        "url": "https://www.arbeitnow.ch/jobs/companies/dufour-aerospace/ai-enablement-intern-dubendorf-70409",
+        "draft": null
+      },
+      {
+        "title": "Kubernetes - GCP",
+        "company": "Infosys",
+        "region": "International/Remote",
+        "score": 7,
+        "url": "https://www.adzuna.co.uk/jobs/details/5210486781?utm_medium=api&utm_source=6d5208d3",
+        "draft": null
+      },
+      {
+        "title": "(Junior) Implementation Specialist (m/w/d)",
+        "company": "samedi GmbH",
+        "region": "International/Remote",
+        "score": 4,
+        "url": "https://www.arbeitnow.com/jobs/companies/samedi-gmbh/junior-implementation-specialist-berlin-8110",
+        "draft": null
+      },
+      {
+        "title": "Internship - GTM",
+        "company": "Telli",
+        "region": "International/Remote",
+        "score": 4,
+        "url": "https://www.arbeitnow.com/jobs/companies/telli/internship-gtm-berlin-47336",
+        "draft": null
+      },
+      {
+        "title": "Trainee Finanzberatung / Junior Finanzberater",
+        "company": "Bendl Investment GmbH",
+        "region": "International/Remote",
+        "score": 4,
+        "url": "https://www.arbeitnow.com/jobs/companies/bendl-investment-gmbh/trainee-finanzberatung-junior-finanzberater-erding-192142",
+        "draft": null
+      }
+    ],
+    "connects": []
+  },
+  {
     "timestamp": "2026-12-01 00:42 UTC",
     "jobs": [
       {
@@ -246,52 +292,6 @@
         "region": "International/Remote",
         "score": 5,
         "url": "https://www.arbeitnow.ch/jobs/companies/swissborg/remote-accounts-payable-intern-268421",
-        "draft": null
-      }
-    ],
-    "connects": []
-  },
-  {
-    "timestamp": "2026-11-27 20:29 UTC",
-    "jobs": [
-      {
-        "title": "Machine Learning & AI Internship",
-        "company": "Pennylane SAS",
-        "region": "International/Remote",
-        "score": 9,
-        "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/machine-learning-ai-internship-paris-85530",
-        "draft": null
-      },
-      {
-        "title": "Junior PMT Architect (All Genders)",
-        "company": "Skdse",
-        "region": "International/Remote",
-        "score": 5,
-        "url": "https://www.arbeitnow.com/jobs/companies/skdse/junior-pmt-architect-all-genders-342583",
-        "draft": null
-      },
-      {
-        "title": "Intern/Working Student Flight Safety (f/m/d)",
-        "company": "isaraerospace",
-        "region": "International/Remote",
-        "score": 5,
-        "url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/intern-working-student-flight-safety-parsdorf-bavaria-12488",
-        "draft": null
-      },
-      {
-        "title": "Senior Data Engineer- Data & AI Platform (f/m/d)",
-        "company": "7NXT GmbH",
-        "region": "International/Remote",
-        "score": 5,
-        "url": "https://www.arbeitnow.com/jobs/companies/7nxt-gmbh/senior-data-engineer-data-ai-platform-berlin-127467",
-        "draft": null
-      },
-      {
-        "title": "Marketing & AI Intern",
-        "company": "Thermeleon B.V.",
-        "region": "International/Remote",
-        "score": 5,
-        "url": "https://www.arbeitnow.nl/jobs/companies/thermeleon-bv/marketing-ai-intern-rotterdam-244860",
         "draft": null
       }
     ],
