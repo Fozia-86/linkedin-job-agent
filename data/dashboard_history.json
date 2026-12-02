@@ -1,5 +1,51 @@
 [
   {
+    "timestamp": "2026-12-02 09:49 UTC",
+    "jobs": [
+      {
+        "title": "Werkstudent als Founders Associate in einem Start-up (m/w/d)",
+        "company": "CBAM Estimator GmbH",
+        "region": "International/Remote",
+        "score": 6,
+        "url": "https://www.arbeitnow.com/jobs/companies/cbam-estimator-gmbh/werkstudent-als-founders-associate-in-einem-start-up-stuttgart-420510",
+        "draft": null
+      },
+      {
+        "title": "Agentic AI Software Engineer Python Developer Finance London",
+        "company": "Joseph Harry",
+        "region": "International/Remote",
+        "score": 7,
+        "url": "https://www.adzuna.co.uk/jobs/land/ad/5960420067?se=uurDojXu8RGcKPwAAL_ZKg&utm_medium=api&utm_source=6d5208d3&v=62D8A9FCB28DD70F752C2042B6C1192874680805",
+        "draft": null
+      },
+      {
+        "title": "Mid-Level Backend Engineer - Ruby (f/m/d)",
+        "company": "finperks GmbH",
+        "region": "International/Remote",
+        "score": 4,
+        "url": "https://www.arbeitnow.com/jobs/companies/finperks-gmbh/mid-level-backend-engineer-ruby-berlin-186075",
+        "draft": null
+      },
+      {
+        "title": "Junior Engineer (Typescript / Python / DevOps / AI / Data)",
+        "company": "Almedia",
+        "region": "International/Remote",
+        "score": 4,
+        "url": "https://www.arbeitnow.com/jobs/companies/almedia/junior-engineer-typescript-python-devops-ai-data-berlin-65405",
+        "draft": null
+      },
+      {
+        "title": "Visiting Talent Associate",
+        "company": "Peec AI",
+        "region": "International/Remote",
+        "score": 4,
+        "url": "https://www.arbeitnow.com/jobs/companies/peec-ai/visiting-talent-associate-berlin-76959",
+        "draft": null
+      }
+    ],
+    "connects": []
+  },
+  {
     "timestamp": "2026-12-01 22:25 UTC",
     "jobs": [
       {
@@ -246,52 +292,6 @@
         "region": "International/Remote",
         "score": 4,
         "url": "https://www.arbeitnow.fr/jobs/companies/doctolib/ai-engineer-intern-paris-levallois-perret-132709",
-        "draft": null
-      }
-    ],
-    "connects": []
-  },
-  {
-    "timestamp": "2026-11-28 12:50 UTC",
-    "jobs": [
-      {
-        "title": "Junior Data & AI Engineer (Finance)",
-        "company": "Prosus",
-        "region": "International/Remote",
-        "score": 8,
-        "url": "https://www.arbeitnow.nl/jobs/companies/prosus/junior-data-ai-engineer-finance-amsterdam-39987",
-        "draft": null
-      },
-      {
-        "title": "Founder's Associate - Internship or Working Student  (m/w/d)",
-        "company": "ARCHIVE GmbH",
-        "region": "International/Remote",
-        "score": 6,
-        "url": "https://www.arbeitnow.com/jobs/companies/archive-gmbh/founders-associate-internship-or-working-student-munich-8493",
-        "draft": null
-      },
-      {
-        "title": "Legal Intern - Corporate and M&A (6 months)",
-        "company": "Qonto",
-        "region": "International/Remote",
-        "score": 5,
-        "url": "https://www.arbeitnow.fr/jobs/companies/qonto/legal-intern-corporate-and-ma-6-months-paris-116466",
-        "draft": null
-      },
-      {
-        "title": "Data Engineer Intern",
-        "company": "Gravis Robotics",
-        "region": "International/Remote",
-        "score": 5,
-        "url": "https://www.arbeitnow.ch/jobs/companies/gravis-robotics/data-engineer-intern-zurich-496199",
-        "draft": null
-      },
-      {
-        "title": "Accounts Payable Intern",
-        "company": "SwissBorg",
-        "region": "International/Remote",
-        "score": 5,
-        "url": "https://www.arbeitnow.ch/jobs/companies/swissborg/remote-accounts-payable-intern-268421",
         "draft": null
       }
     ],
