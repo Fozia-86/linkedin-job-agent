@@ -1,5 +1,51 @@
 [
   {
+    "timestamp": "2026-12-03 03:36 UTC",
+    "jobs": [
+      {
+        "title": "Software Engineering Internship (CI, AI Security & Engineering Factory)",
+        "company": "Pennylane SAS",
+        "region": "International/Remote",
+        "score": 6,
+        "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/software-engineering-internship-ci-ai-security-engineering-factory-paris-330678",
+        "draft": null
+      },
+      {
+        "title": "Software Engineer (Java/Angular/Kubernetes)",
+        "company": "PrivaSphere AG",
+        "region": "International/Remote",
+        "score": 6,
+        "url": "https://www.arbeitnow.ch/jobs/companies/privasphere-ag/software-engineer-java-angular-kubernetes-zurich-152210",
+        "draft": null
+      },
+      {
+        "title": "DevOps Engineering Intern",
+        "company": "Sonio",
+        "region": "International/Remote",
+        "score": 5,
+        "url": "https://www.arbeitnow.fr/jobs/companies/sonio/devops-engineering-intern-paris-29828",
+        "draft": null
+      },
+      {
+        "title": "Full-Stack Developer \u2013 PIM, Automation & AI",
+        "company": "Gusti Leder GmbH",
+        "region": "International/Remote",
+        "score": 4,
+        "url": "https://www.arbeitnow.com/jobs/companies/gusti-leder-gmbh/full-stack-developer-pim-automation-ai-rostock-453396",
+        "draft": null
+      },
+      {
+        "title": "Backend Engineer",
+        "company": "Duna",
+        "region": "International/Remote",
+        "score": 4,
+        "url": "https://www.arbeitnow.nl/jobs/companies/duna/remote-backend-engineer-330980",
+        "draft": null
+      }
+    ],
+    "connects": []
+  },
+  {
     "timestamp": "2026-12-02 09:49 UTC",
     "jobs": [
       {
@@ -254,44 +300,6 @@
         "region": "International/Remote",
         "score": 4,
         "url": "https://www.arbeitnow.com/jobs/companies/enpal/founders-associate-new-venture-berlin-450314",
-        "draft": null
-      }
-    ],
-    "connects": []
-  },
-  {
-    "timestamp": "2026-11-28 19:22 UTC",
-    "jobs": [
-      {
-        "title": "GCP Developer / Architect - Python / Golang / Kubernetes",
-        "company": "Square One Resources",
-        "region": "International/Remote",
-        "score": 8,
-        "url": "https://www.adzuna.co.uk/jobs/land/ad/5978299609?se=Dp3IBWHr8RGPKfIUkWfQjg&utm_medium=api&utm_source=6d5208d3&v=74B7F63A33EA49BA41AA6164E2448914A2E3B7E0",
-        "draft": null
-      },
-      {
-        "title": "Senior Backend Engineer",
-        "company": "Monzo",
-        "region": "International/Remote",
-        "score": 5,
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/monzo/senior-backend-engineer-cardiff-251881",
-        "draft": null
-      },
-      {
-        "title": "Platform / DevOps Engineer",
-        "company": "Lemonway",
-        "region": "International/Remote",
-        "score": 4,
-        "url": "https://www.arbeitnow.fr/jobs/companies/lemonway/platform-devops-engineer-paris-290124",
-        "draft": null
-      },
-      {
-        "title": "AI Engineer Intern (x/f/m) - Paris",
-        "company": "Doctolib",
-        "region": "International/Remote",
-        "score": 4,
-        "url": "https://www.arbeitnow.fr/jobs/companies/doctolib/ai-engineer-intern-paris-levallois-perret-132709",
         "draft": null
       }
     ],
