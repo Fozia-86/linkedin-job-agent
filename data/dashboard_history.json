@@ -1,5 +1,51 @@
 [
   {
+    "timestamp": "2026-12-04 20:07 UTC",
+    "jobs": [
+      {
+        "title": "Freelance Backend Engineer",
+        "company": "Projectsbyif",
+        "region": "International/Remote",
+        "score": 9,
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/projectsbyif/freelance-backend-engineer-london-120470",
+        "draft": null
+      },
+      {
+        "title": "Partnerships Operations Associate",
+        "company": "TRM Labs",
+        "region": "International/Remote",
+        "score": 5,
+        "url": "https://remoteOK.com/remote-jobs/remote-partnerships-operations-associate-trm-labs-1138505",
+        "draft": null
+      },
+      {
+        "title": "Professional Backend Developer (w/m/d)",
+        "company": "Plunet GmbH",
+        "region": "International/Remote",
+        "score": 5,
+        "url": "https://www.arbeitnow.com/jobs/companies/plunet-gmbh/professional-backend-developer-wurzburg-51375",
+        "draft": null
+      },
+      {
+        "title": "Software Architect Azure AI",
+        "company": "adesso Netherlands",
+        "region": "International/Remote",
+        "score": 5,
+        "url": "https://www.arbeitnow.nl/jobs/companies/adesso-netherlands/software-architect-azure-ai-utrecht-59974",
+        "draft": null
+      },
+      {
+        "title": "Intern - AI Financial Advisory (m/w/d)",
+        "company": "Finton",
+        "region": "International/Remote",
+        "score": 4,
+        "url": "https://www.arbeitnow.com/jobs/companies/finton/intern-ai-financial-advisory-cologne-287922",
+        "draft": null
+      }
+    ],
+    "connects": []
+  },
+  {
     "timestamp": "2026-12-04 05:04 UTC",
     "jobs": [
       {
@@ -254,52 +300,6 @@
         "region": "International/Remote",
         "score": 5,
         "url": "https://www.arbeitnow.fr/jobs/companies/smart-impulse/energy-efficiency-engineer-intern-paris-35698",
-        "draft": null
-      }
-    ],
-    "connects": []
-  },
-  {
-    "timestamp": "2026-11-30 15:07 UTC",
-    "jobs": [
-      {
-        "title": "Data & AI Solutions Architect (GCP)",
-        "company": "International Business Solutions Consulting Limited",
-        "region": "International/Remote",
-        "score": 10,
-        "url": "https://www.adzuna.co.uk/jobs/details/5974397376?utm_medium=api&utm_source=6d5208d3",
-        "draft": null
-      },
-      {
-        "title": "Founder\u2019s Associate Werkstudent:in",
-        "company": "Northbound",
-        "region": "International/Remote",
-        "score": 6,
-        "url": "https://www.arbeitnow.com/jobs/companies/northbound/founders-associate-werkstudentin-berlin-164198",
-        "draft": null
-      },
-      {
-        "title": "Technical Support & DevOps Engineer",
-        "company": "Atfinity",
-        "region": "International/Remote",
-        "score": 6,
-        "url": "https://www.arbeitnow.ch/jobs/companies/atfinity/technical-support-devops-engineer-zurich-381466",
-        "draft": null
-      },
-      {
-        "title": "Systems & IT Engineer (w/m/d) 100%",
-        "company": "Papers AG",
-        "region": "International/Remote",
-        "score": 6,
-        "url": "https://www.arbeitnow.ch/jobs/companies/papers-ag/systems-it-engineer-100-zug-496853",
-        "draft": null
-      },
-      {
-        "title": "AI Platform Architect \u2013 GenAI, LLM &#38; Agentic AI",
-        "company": "PROSTAFF Schweiz GmbH",
-        "region": "International/Remote",
-        "score": 6,
-        "url": "https://www.arbeitnow.ch/jobs/companies/prostaff-schweiz-gmbh/ai-platform-architect-genai-llm-38-agentic-ai-bern-228862",
         "draft": null
       }
     ],
