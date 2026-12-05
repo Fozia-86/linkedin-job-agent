@@ -1,5 +1,51 @@
 [
   {
+    "timestamp": "2026-12-05 19:41 UTC",
+    "jobs": [
+      {
+        "title": "Kubernetes Administrator/Private Cloud Engineer (m/w/d)",
+        "company": "virtual7 GmbH",
+        "region": "International/Remote",
+        "score": 6,
+        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-kubernetes-administrator-private-cloud-engineer-karlsruhe-146586",
+        "draft": null
+      },
+      {
+        "title": "Infrastructure Engineer / GCP / Kubernetes / Load Testing",
+        "company": "Kelly Services",
+        "region": "International/Remote",
+        "score": 8,
+        "url": "https://www.adzuna.com/land/ad/5932117865?se=uuOM6ePw8RGd66TepZIIPg&utm_medium=api&utm_source=6d5208d3&v=854B8BBC4089F6169738F347498277ED6BB85195",
+        "draft": null
+      },
+      {
+        "title": "Legal Intern - Corporate and M&A (6 months)",
+        "company": "Qonto",
+        "region": "International/Remote",
+        "score": 5,
+        "url": "https://www.arbeitnow.fr/jobs/companies/qonto/legal-intern-corporate-and-ma-6-months-paris-161471",
+        "draft": null
+      },
+      {
+        "title": "US Tax and Accounting Specialist (CPA / EA), Part-time",
+        "company": "Ruby Labs",
+        "region": "International/Remote",
+        "score": 4,
+        "url": "https://www.arbeitnow.com/jobs/companies/ruby-labs/remote-us-tax-and-accounting-specialist-cpa-ea-part-time-129787",
+        "draft": null
+      },
+      {
+        "title": "Praktikum (m/w/d): Founder's Associate (Fokus Social Media & Content Creation)",
+        "company": "belong. cosmetics",
+        "region": "International/Remote",
+        "score": 4,
+        "url": "https://www.arbeitnow.com/jobs/companies/belong-cosmetics/praktikum-founders-associate-fokus-social-media-content-creation-hamburg-435500",
+        "draft": null
+      }
+    ],
+    "connects": []
+  },
+  {
     "timestamp": "2026-12-05 13:09 UTC",
     "jobs": [
       {
@@ -254,52 +300,6 @@
         "region": "International/Remote",
         "score": 4,
         "url": "https://www.arbeitnow.com/jobs/companies/peec-ai/visiting-talent-associate-berlin-76959",
-        "draft": null
-      }
-    ],
-    "connects": []
-  },
-  {
-    "timestamp": "2026-12-01 22:25 UTC",
-    "jobs": [
-      {
-        "title": "AI Enablement Intern",
-        "company": "Dufour Aerospace",
-        "region": "International/Remote",
-        "score": 6,
-        "url": "https://www.arbeitnow.ch/jobs/companies/dufour-aerospace/ai-enablement-intern-dubendorf-70409",
-        "draft": null
-      },
-      {
-        "title": "Kubernetes - GCP",
-        "company": "Infosys",
-        "region": "International/Remote",
-        "score": 7,
-        "url": "https://www.adzuna.co.uk/jobs/details/5210486781?utm_medium=api&utm_source=6d5208d3",
-        "draft": null
-      },
-      {
-        "title": "(Junior) Implementation Specialist (m/w/d)",
-        "company": "samedi GmbH",
-        "region": "International/Remote",
-        "score": 4,
-        "url": "https://www.arbeitnow.com/jobs/companies/samedi-gmbh/junior-implementation-specialist-berlin-8110",
-        "draft": null
-      },
-      {
-        "title": "Internship - GTM",
-        "company": "Telli",
-        "region": "International/Remote",
-        "score": 4,
-        "url": "https://www.arbeitnow.com/jobs/companies/telli/internship-gtm-berlin-47336",
-        "draft": null
-      },
-      {
-        "title": "Trainee Finanzberatung / Junior Finanzberater",
-        "company": "Bendl Investment GmbH",
-        "region": "International/Remote",
-        "score": 4,
-        "url": "https://www.arbeitnow.com/jobs/companies/bendl-investment-gmbh/trainee-finanzberatung-junior-finanzberater-erding-192142",
         "draft": null
       }
     ],
