@@ -1,5 +1,51 @@
 [
   {
+    "timestamp": "2026-12-06 13:08 UTC",
+    "jobs": [
+      {
+        "title": "Founder\u2019s Associate Intern (m/w/d)",
+        "company": "Amperecloud GmbH",
+        "region": "International/Remote",
+        "score": 5,
+        "url": "https://www.arbeitnow.com/jobs/companies/amperecloud-gmbh/founders-associate-intern-berlin-254682",
+        "draft": null
+      },
+      {
+        "title": "Kubernetes - GCP",
+        "company": "Infosys",
+        "region": "International/Remote",
+        "score": 7,
+        "url": "https://www.adzuna.co.uk/jobs/details/5210486781?utm_medium=api&utm_source=6d5208d3",
+        "draft": null
+      },
+      {
+        "title": "Associate (m/w/d)",
+        "company": "assemblean",
+        "region": "International/Remote",
+        "score": 4,
+        "url": "https://www.arbeitnow.com/jobs/companies/assemblean/associate-paderborn-475644",
+        "draft": null
+      },
+      {
+        "title": "Junior Consultant (m/w/d) - Praktikum",
+        "company": "Bridgemaker GmbH",
+        "region": "International/Remote",
+        "score": 4,
+        "url": "https://www.arbeitnow.com/jobs/companies/bridgemaker-gmbh/junior-consultant-praktikum-berlin-169881",
+        "draft": null
+      },
+      {
+        "title": "Forward Deployed Engineer (m/w/d)",
+        "company": "Mayflower GmbH",
+        "region": "International/Remote",
+        "score": 4,
+        "url": "https://www.arbeitnow.com/jobs/companies/mayflower-gmbh/forward-deployed-engineer-wurzburg-261416",
+        "draft": null
+      }
+    ],
+    "connects": []
+  },
+  {
     "timestamp": "2026-12-05 19:41 UTC",
     "jobs": [
       {
@@ -254,52 +300,6 @@
         "region": "International/Remote",
         "score": 4,
         "url": "https://www.arbeitnow.nl/jobs/companies/duna/remote-backend-engineer-330980",
-        "draft": null
-      }
-    ],
-    "connects": []
-  },
-  {
-    "timestamp": "2026-12-02 09:49 UTC",
-    "jobs": [
-      {
-        "title": "Werkstudent als Founders Associate in einem Start-up (m/w/d)",
-        "company": "CBAM Estimator GmbH",
-        "region": "International/Remote",
-        "score": 6,
-        "url": "https://www.arbeitnow.com/jobs/companies/cbam-estimator-gmbh/werkstudent-als-founders-associate-in-einem-start-up-stuttgart-420510",
-        "draft": null
-      },
-      {
-        "title": "Agentic AI Software Engineer Python Developer Finance London",
-        "company": "Joseph Harry",
-        "region": "International/Remote",
-        "score": 7,
-        "url": "https://www.adzuna.co.uk/jobs/land/ad/5960420067?se=uurDojXu8RGcKPwAAL_ZKg&utm_medium=api&utm_source=6d5208d3&v=62D8A9FCB28DD70F752C2042B6C1192874680805",
-        "draft": null
-      },
-      {
-        "title": "Mid-Level Backend Engineer - Ruby (f/m/d)",
-        "company": "finperks GmbH",
-        "region": "International/Remote",
-        "score": 4,
-        "url": "https://www.arbeitnow.com/jobs/companies/finperks-gmbh/mid-level-backend-engineer-ruby-berlin-186075",
-        "draft": null
-      },
-      {
-        "title": "Junior Engineer (Typescript / Python / DevOps / AI / Data)",
-        "company": "Almedia",
-        "region": "International/Remote",
-        "score": 4,
-        "url": "https://www.arbeitnow.com/jobs/companies/almedia/junior-engineer-typescript-python-devops-ai-data-berlin-65405",
-        "draft": null
-      },
-      {
-        "title": "Visiting Talent Associate",
-        "company": "Peec AI",
-        "region": "International/Remote",
-        "score": 4,
-        "url": "https://www.arbeitnow.com/jobs/companies/peec-ai/visiting-talent-associate-berlin-76959",
         "draft": null
       }
     ],
