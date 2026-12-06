@@ -1,5 +1,51 @@
 [
   {
+    "timestamp": "2026-12-06 19:42 UTC",
+    "jobs": [
+      {
+        "title": "Junior Legal - IT/Software & Contracts ( M/F)",
+        "company": "Horizontradingsolutions",
+        "region": "International/Remote",
+        "score": 5,
+        "url": "https://www.arbeitnow.fr/jobs/companies/horizontradingsolutions/junior-legal-it-software-contracts-m-f-paris-paris-436342",
+        "draft": null
+      },
+      {
+        "title": "Founders Associate - Operations",
+        "company": "Heidi Systems",
+        "region": "International/Remote",
+        "score": 4,
+        "url": "https://www.arbeitnow.com/jobs/companies/heidi-systems/founders-associate-operations-berlin-144499",
+        "draft": null
+      },
+      {
+        "title": "Forward Deployed Engineer (m/w/d)",
+        "company": "Mayflower GmbH",
+        "region": "International/Remote",
+        "score": 4,
+        "url": "https://www.arbeitnow.com/jobs/companies/mayflower-gmbh/forward-deployed-engineer-munich-139933",
+        "draft": null
+      },
+      {
+        "title": "IP & Licensing - Intern",
+        "company": "Mistral.ai",
+        "region": "International/Remote",
+        "score": 4,
+        "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/ip-licensing-intern-paris-343070",
+        "draft": null
+      },
+      {
+        "title": "Cloud and Platform Engineer",
+        "company": "SwissPeak Partners GmbH",
+        "region": "International/Remote",
+        "score": 4,
+        "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/cloud-and-platform-engineer-zurich-468842",
+        "draft": null
+      }
+    ],
+    "connects": []
+  },
+  {
     "timestamp": "2026-12-06 13:08 UTC",
     "jobs": [
       {
@@ -254,52 +300,6 @@
         "region": "International/Remote",
         "score": 4,
         "url": "https://www.arbeitnow.com/jobs/companies/vaerm-gmbh/founders-associate-praktikum-oder-werkstudent-berlin-111042",
-        "draft": null
-      }
-    ],
-    "connects": []
-  },
-  {
-    "timestamp": "2026-12-03 03:36 UTC",
-    "jobs": [
-      {
-        "title": "Software Engineering Internship (CI, AI Security & Engineering Factory)",
-        "company": "Pennylane SAS",
-        "region": "International/Remote",
-        "score": 6,
-        "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/software-engineering-internship-ci-ai-security-engineering-factory-paris-330678",
-        "draft": null
-      },
-      {
-        "title": "Software Engineer (Java/Angular/Kubernetes)",
-        "company": "PrivaSphere AG",
-        "region": "International/Remote",
-        "score": 6,
-        "url": "https://www.arbeitnow.ch/jobs/companies/privasphere-ag/software-engineer-java-angular-kubernetes-zurich-152210",
-        "draft": null
-      },
-      {
-        "title": "DevOps Engineering Intern",
-        "company": "Sonio",
-        "region": "International/Remote",
-        "score": 5,
-        "url": "https://www.arbeitnow.fr/jobs/companies/sonio/devops-engineering-intern-paris-29828",
-        "draft": null
-      },
-      {
-        "title": "Full-Stack Developer \u2013 PIM, Automation & AI",
-        "company": "Gusti Leder GmbH",
-        "region": "International/Remote",
-        "score": 4,
-        "url": "https://www.arbeitnow.com/jobs/companies/gusti-leder-gmbh/full-stack-developer-pim-automation-ai-rostock-453396",
-        "draft": null
-      },
-      {
-        "title": "Backend Engineer",
-        "company": "Duna",
-        "region": "International/Remote",
-        "score": 4,
-        "url": "https://www.arbeitnow.nl/jobs/companies/duna/remote-backend-engineer-330980",
         "draft": null
       }
     ],
