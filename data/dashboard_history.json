@@ -1,5 +1,51 @@
 [
   {
+    "timestamp": "2026-12-07 14:57 UTC",
+    "jobs": [
+      {
+        "title": "Data & AI Solutions Architect (GCP)",
+        "company": "International Business Solutions Consulting Limited",
+        "region": "International/Remote",
+        "score": 10,
+        "url": "https://www.adzuna.co.uk/jobs/land/ad/5974397376?se=4veyhE7y8RGsR4XBnalKWA&utm_medium=api&utm_source=6d5208d3&v=3FE7C6011513536276C7E4C7FDA5B8999303F989",
+        "draft": null
+      },
+      {
+        "title": "Fire Engineer Graduate",
+        "company": "Jensenhughes",
+        "region": "International/Remote",
+        "score": 5,
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/jensenhughes/fire-engineer-graduate-sydney-australia-318239",
+        "draft": null
+      },
+      {
+        "title": "DeFi Quant Research Intern (Digital Assets Market Making) - Brussels",
+        "company": "Keyrock",
+        "region": "International/Remote",
+        "score": 5,
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/keyrock/defi-quant-research-intern-digital-assets-market-making-brussels-london-111468",
+        "draft": null
+      },
+      {
+        "title": "Talent Acquisition Internship",
+        "company": "Tomtom",
+        "region": "International/Remote",
+        "score": 5,
+        "url": "https://www.arbeitnow.nl/jobs/companies/tomtom/talent-acquisition-internship-amsterdam-the-netherlands-366671",
+        "draft": null
+      },
+      {
+        "title": "Data Sourcing Intern",
+        "company": "Tomtom",
+        "region": "International/Remote",
+        "score": 5,
+        "url": "https://www.arbeitnow.nl/jobs/companies/tomtom/data-sourcing-intern-amsterdam-the-netherlands-392404",
+        "draft": null
+      }
+    ],
+    "connects": []
+  },
+  {
     "timestamp": "2026-12-06 19:42 UTC",
     "jobs": [
       {
@@ -270,36 +316,6 @@
         "region": "International/Remote",
         "score": 5,
         "url": "https://www.arbeitnow.ch/jobs/companies/conipartner-ag/associate-fund-valuation-nav-zurich-11490",
-        "draft": null
-      }
-    ],
-    "connects": []
-  },
-  {
-    "timestamp": "2026-12-03 14:11 UTC",
-    "jobs": [
-      {
-        "title": "Graduate Fire Engineer 2027 Start - Glasgow",
-        "company": "Jensenhughes",
-        "region": "International/Remote",
-        "score": 5,
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/jensenhughes/graduate-fire-engineer-2027-start-glasgow-264779",
-        "draft": null
-      },
-      {
-        "title": "Senior Full Stack Software Engineer \u00e2\u0080\u0093 Java & GCP",
-        "company": "Ontrac Solutions",
-        "region": "International/Remote",
-        "score": 4,
-        "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-java-gcp-ontrac-solutions-1138442",
-        "draft": null
-      },
-      {
-        "title": "Founder's Associate (m/w/d) \u2013 Praktikum oder Werkstudent",
-        "company": "vaerm GmbH",
-        "region": "International/Remote",
-        "score": 4,
-        "url": "https://www.arbeitnow.com/jobs/companies/vaerm-gmbh/founders-associate-praktikum-oder-werkstudent-berlin-111042",
         "draft": null
       }
     ],
