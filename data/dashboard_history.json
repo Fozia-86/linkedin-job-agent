@@ -1,5 +1,51 @@
 [
   {
+    "timestamp": "2026-12-08 22:50 UTC",
+    "jobs": [
+      {
+        "title": "Graduate E-commerce Executive",
+        "company": "Sand & Sky",
+        "region": "International/Remote",
+        "score": 5,
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/sand-sky/graduate-e-commerce-executive-london-265732",
+        "draft": null
+      },
+      {
+        "title": "HR People Ops Intern",
+        "company": "Signal Processing Engineer (RF Processing & Analytics)",
+        "region": "International/Remote",
+        "score": 5,
+        "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/hr-people-ops-intern-orly-304202",
+        "draft": null
+      },
+      {
+        "title": "Confirmed Site Reliability Engineer - GCP",
+        "company": "Doctrine",
+        "region": "International/Remote",
+        "score": 5,
+        "url": "https://www.arbeitnow.fr/jobs/companies/doctrine/confirmed-site-reliability-engineer-gcp-paris-477803",
+        "draft": null
+      },
+      {
+        "title": "Agentic AI Developer",
+        "company": "Alliance IT",
+        "region": "International/Remote",
+        "score": 7,
+        "url": "https://www.adzuna.com/land/ad/5990337491?se=rNP_0Fnz8RGDc8eY4TavbQ&utm_medium=api&utm_source=6d5208d3&v=EC8DB6F01E14D70C8446F60A9D3A11B24719D255",
+        "draft": null
+      },
+      {
+        "title": "AI Engineer intern (x/f/m) - Berlin",
+        "company": "Doctolib",
+        "region": "International/Remote",
+        "score": 4,
+        "url": "https://www.arbeitnow.com/jobs/companies/doctolib/ai-engineer-intern-berlin-67081",
+        "draft": null
+      }
+    ],
+    "connects": []
+  },
+  {
     "timestamp": "2026-12-08 15:20 UTC",
     "jobs": [
       {
@@ -254,52 +300,6 @@
         "region": "International/Remote",
         "score": 4,
         "url": "https://www.arbeitnow.com/jobs/companies/belong-cosmetics/praktikum-founders-associate-fokus-social-media-content-creation-hamburg-435500",
-        "draft": null
-      }
-    ],
-    "connects": []
-  },
-  {
-    "timestamp": "2026-12-05 13:09 UTC",
-    "jobs": [
-      {
-        "title": "IT Internship: Backend Engineer",
-        "company": "Swisscom",
-        "region": "International/Remote",
-        "score": 8,
-        "url": "https://www.arbeitnow.nl/jobs/companies/swisscom/it-internship-backend-engineer-rotterdam-367215",
-        "draft": null
-      },
-      {
-        "title": "Graduate Product Engineer",
-        "company": "Bigblue",
-        "region": "International/Remote",
-        "score": 6,
-        "url": "https://www.arbeitnow.fr/jobs/companies/bigblue/graduate-product-engineer-paris-269943",
-        "draft": null
-      },
-      {
-        "title": "GCP Gemini AI Developer",
-        "company": "CoSourcing Partners",
-        "region": "International/Remote",
-        "score": 8,
-        "url": "https://www.adzuna.com/details/5805802547?utm_medium=api&utm_source=6d5208d3",
-        "draft": null
-      },
-      {
-        "title": "Junior Performance Marketer (Remote - Ukraine)",
-        "company": "EverAI",
-        "region": "International/Remote",
-        "score": 5,
-        "url": "https://remoteOK.com/remote-jobs/remote-junior-performance-marketer-remote-ukraine-everai-1138561",
-        "draft": null
-      },
-      {
-        "title": "Frontend Engineer - Agentic AI",
-        "company": "Hawk",
-        "region": "International/Remote",
-        "score": 5,
-        "url": "https://www.arbeitnow.com/jobs/companies/hawk/frontend-engineer-agentic-ai-munich-237317",
         "draft": null
       }
     ],
