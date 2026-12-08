@@ -1,5 +1,51 @@
 [
   {
+    "timestamp": "2026-12-08 15:20 UTC",
+    "jobs": [
+      {
+        "title": "Werkstudent (m/w/d) \u2013 Executive Assistant / Founder's Associate",
+        "company": "VAYS Ventures GmbH",
+        "region": "International/Remote",
+        "score": 6,
+        "url": "https://www.arbeitnow.com/jobs/companies/vays-ventures-gmbh/werkstudent-executive-assistant-founders-associate-heidelberg-298858",
+        "draft": null
+      },
+      {
+        "title": "Praktikant (m/w/d) Multi-Agent Orchestration & AI Engineering",
+        "company": "Concept Reply GmbH",
+        "region": "International/Remote",
+        "score": 6,
+        "url": "https://www.arbeitnow.com/jobs/companies/concept-reply-gmbh/praktikant-multi-agent-orchestration-ai-engineering-munich-142658",
+        "draft": null
+      },
+      {
+        "title": "Junior Analytics Specialist",
+        "company": "Spiralyze",
+        "region": "International/Remote",
+        "score": 5,
+        "url": "https://remoteOK.com/remote-jobs/remote-junior-analytics-specialist-spiralyze-1138711",
+        "draft": null
+      },
+      {
+        "title": "Junior Performance Marketer (Remote - Ukraine)",
+        "company": "EverAI",
+        "region": "International/Remote",
+        "score": 5,
+        "url": "https://remoteOK.com/remote-jobs/remote-junior-performance-marketer-remote-ukraine-everai-1138561",
+        "draft": null
+      },
+      {
+        "title": "AI Platform Engineer \u2013 Azure & AI Infrastructure (Relocation Provided)",
+        "company": "Wypoon",
+        "region": "International/Remote",
+        "score": 5,
+        "url": "https://www.arbeitnow.nl/jobs/companies/wypoon/ai-platform-engineer-azure-ai-infrastructure-relocation-provided-amsterdam-429921",
+        "draft": null
+      }
+    ],
+    "connects": []
+  },
+  {
     "timestamp": "2026-12-08 00:59 UTC",
     "jobs": [
       {
@@ -254,52 +300,6 @@
         "region": "International/Remote",
         "score": 5,
         "url": "https://www.arbeitnow.com/jobs/companies/hawk/frontend-engineer-agentic-ai-munich-237317",
-        "draft": null
-      }
-    ],
-    "connects": []
-  },
-  {
-    "timestamp": "2026-12-04 20:07 UTC",
-    "jobs": [
-      {
-        "title": "Freelance Backend Engineer",
-        "company": "Projectsbyif",
-        "region": "International/Remote",
-        "score": 9,
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/projectsbyif/freelance-backend-engineer-london-120470",
-        "draft": null
-      },
-      {
-        "title": "Partnerships Operations Associate",
-        "company": "TRM Labs",
-        "region": "International/Remote",
-        "score": 5,
-        "url": "https://remoteOK.com/remote-jobs/remote-partnerships-operations-associate-trm-labs-1138505",
-        "draft": null
-      },
-      {
-        "title": "Professional Backend Developer (w/m/d)",
-        "company": "Plunet GmbH",
-        "region": "International/Remote",
-        "score": 5,
-        "url": "https://www.arbeitnow.com/jobs/companies/plunet-gmbh/professional-backend-developer-wurzburg-51375",
-        "draft": null
-      },
-      {
-        "title": "Software Architect Azure AI",
-        "company": "adesso Netherlands",
-        "region": "International/Remote",
-        "score": 5,
-        "url": "https://www.arbeitnow.nl/jobs/companies/adesso-netherlands/software-architect-azure-ai-utrecht-59974",
-        "draft": null
-      },
-      {
-        "title": "Intern - AI Financial Advisory (m/w/d)",
-        "company": "Finton",
-        "region": "International/Remote",
-        "score": 4,
-        "url": "https://www.arbeitnow.com/jobs/companies/finton/intern-ai-financial-advisory-cologne-287922",
         "draft": null
       }
     ],
