@@ -1,5 +1,51 @@
 [
   {
+    "timestamp": "2026-12-11 20:38 UTC",
+    "jobs": [
+      {
+        "title": "Python Developer \u2013 FastAPI / Kubernetes / Agentic AI",
+        "company": "ASCII Group LLC",
+        "region": "International/Remote",
+        "score": 14,
+        "url": "https://www.adzuna.com/land/ad/5998420932?se=1Nio3KL18RGSCe0hnxOY1A&utm_medium=api&utm_source=6d5208d3&v=D0C7F3DC245B5566070347DE955898882B9D2CB8",
+        "draft": null
+      },
+      {
+        "title": "Backend Engineer - Integration Platform",
+        "company": "BLP Digital AG",
+        "region": "International/Remote",
+        "score": 8,
+        "url": "https://www.arbeitnow.ch/jobs/companies/blp-digital-ag/backend-engineer-integration-platform-zurich-389871",
+        "draft": null
+      },
+      {
+        "title": "Junior Analytics Specialist",
+        "company": "Spiralyze",
+        "region": "International/Remote",
+        "score": 5,
+        "url": "https://remoteOK.com/remote-jobs/remote-junior-analytics-specialist-spiralyze-1138711",
+        "draft": null
+      },
+      {
+        "title": "AI Engineer (AI & GenAI) - Finance Domain",
+        "company": "Decathlontechnology",
+        "region": "International/Remote",
+        "score": 5,
+        "url": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/ai-engineer-ai-genai-finance-domain-lille-jardin-des-plantes-nord-paris-paris-27568",
+        "draft": null
+      },
+      {
+        "title": "Junior Functioneel Beheerder & Data Analist",
+        "company": "The Trainee Company",
+        "region": "International/Remote",
+        "score": 5,
+        "url": "https://www.arbeitnow.nl/jobs/companies/the-trainee-company/junior-functioneel-beheerder-data-analist-den-bosch-3503",
+        "draft": null
+      }
+    ],
+    "connects": []
+  },
+  {
     "timestamp": "2026-12-11 05:00 UTC",
     "jobs": [
       {
@@ -270,36 +316,6 @@
         "region": "International/Remote",
         "score": 5,
         "url": "https://www.arbeitnow.nl/jobs/companies/wypoon/ai-platform-engineer-azure-ai-infrastructure-relocation-provided-amsterdam-429921",
-        "draft": null
-      }
-    ],
-    "connects": []
-  },
-  {
-    "timestamp": "2026-12-08 00:59 UTC",
-    "jobs": [
-      {
-        "title": "Data Scientist & ML Engineer - Predictive Analytics & Agentic AI",
-        "company": "Intersnack IT KG",
-        "region": "International/Remote",
-        "score": 4,
-        "url": "https://www.arbeitnow.com/jobs/companies/intersnack-it-kg/data-scientist-ml-engineer-predictive-analytics-agentic-ai-dusseldorf-211117",
-        "draft": null
-      },
-      {
-        "title": "Junior Customer Specialist (m/w/d) Deutsch - E-Mobilit\u00e4t & Automotive Services",
-        "company": "Next Job Abroad",
-        "region": "International/Remote",
-        "score": 4,
-        "url": "https://www.arbeitnow.ch/jobs/companies/next-job-abroad/junior-customer-specialist-deutsch-e-mobilitat-automotive-services-winterthur-457689",
-        "draft": null
-      },
-      {
-        "title": "Data & AI Solutions Architect (GCP)",
-        "company": "International Business Solutions Consulting Limited",
-        "region": "International/Remote",
-        "score": 4,
-        "url": "https://www.adzuna.co.uk/jobs/land/ad/5992648954?se=frzQmKLy8RGLvvwR-DfwmA&utm_medium=api&utm_source=6d5208d3&v=A892087696CD3E099293ECF76C7E9B39654516EB",
         "draft": null
       }
     ],
