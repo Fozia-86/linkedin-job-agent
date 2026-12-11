@@ -1,5 +1,51 @@
 [
   {
+    "timestamp": "2026-12-11 05:00 UTC",
+    "jobs": [
+      {
+        "title": "Lab Operations Associate",
+        "company": "Adaptyv",
+        "region": "International/Remote",
+        "score": 6,
+        "url": "https://www.arbeitnow.ch/jobs/companies/adaptyv/lab-operations-associate-lausanne-266225",
+        "draft": null
+      },
+      {
+        "title": "Business Operations (Intern / Working Student)",
+        "company": "Adaptyv",
+        "region": "International/Remote",
+        "score": 6,
+        "url": "https://www.arbeitnow.ch/jobs/companies/adaptyv/business-operations-intern-working-student-lausanne-347454",
+        "draft": null
+      },
+      {
+        "title": "Intern Solutions Engineer - DACH (AI x Greentech) (m/f/d)",
+        "company": "Reonic",
+        "region": "International/Remote",
+        "score": 5,
+        "url": "https://www.arbeitnow.com/jobs/companies/reonic/intern-solutions-engineer-dach-ai-x-greentech-berlin-227063",
+        "draft": null
+      },
+      {
+        "title": "Working Student / Intern \u2013 Talent Acquisition (m/f/d)",
+        "company": "Quantum-Systems GmbH",
+        "region": "International/Remote",
+        "score": 5,
+        "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/working-student-intern-talent-acquisition-gilching-426196",
+        "draft": null
+      },
+      {
+        "title": "Operations Associate",
+        "company": "Hargreaves Lansdown",
+        "region": "International/Remote",
+        "score": 5,
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/hargreaves-lansdown/operations-associate-bristol-59084",
+        "draft": null
+      }
+    ],
+    "connects": []
+  },
+  {
     "timestamp": "2026-12-10 19:26 UTC",
     "jobs": [
       {
@@ -254,52 +300,6 @@
         "region": "International/Remote",
         "score": 4,
         "url": "https://www.adzuna.co.uk/jobs/land/ad/5992648954?se=frzQmKLy8RGLvvwR-DfwmA&utm_medium=api&utm_source=6d5208d3&v=A892087696CD3E099293ECF76C7E9B39654516EB",
-        "draft": null
-      }
-    ],
-    "connects": []
-  },
-  {
-    "timestamp": "2026-12-07 14:57 UTC",
-    "jobs": [
-      {
-        "title": "Data & AI Solutions Architect (GCP)",
-        "company": "International Business Solutions Consulting Limited",
-        "region": "International/Remote",
-        "score": 10,
-        "url": "https://www.adzuna.co.uk/jobs/land/ad/5974397376?se=4veyhE7y8RGsR4XBnalKWA&utm_medium=api&utm_source=6d5208d3&v=3FE7C6011513536276C7E4C7FDA5B8999303F989",
-        "draft": null
-      },
-      {
-        "title": "Fire Engineer Graduate",
-        "company": "Jensenhughes",
-        "region": "International/Remote",
-        "score": 5,
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/jensenhughes/fire-engineer-graduate-sydney-australia-318239",
-        "draft": null
-      },
-      {
-        "title": "DeFi Quant Research Intern (Digital Assets Market Making) - Brussels",
-        "company": "Keyrock",
-        "region": "International/Remote",
-        "score": 5,
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/keyrock/defi-quant-research-intern-digital-assets-market-making-brussels-london-111468",
-        "draft": null
-      },
-      {
-        "title": "Talent Acquisition Internship",
-        "company": "Tomtom",
-        "region": "International/Remote",
-        "score": 5,
-        "url": "https://www.arbeitnow.nl/jobs/companies/tomtom/talent-acquisition-internship-amsterdam-the-netherlands-366671",
-        "draft": null
-      },
-      {
-        "title": "Data Sourcing Intern",
-        "company": "Tomtom",
-        "region": "International/Remote",
-        "score": 5,
-        "url": "https://www.arbeitnow.nl/jobs/companies/tomtom/data-sourcing-intern-amsterdam-the-netherlands-392404",
         "draft": null
       }
     ],
