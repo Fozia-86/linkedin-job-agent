@@ -1,5 +1,51 @@
 [
   {
+    "timestamp": "2026-12-12 19:26 UTC",
+    "jobs": [
+      {
+        "title": "Senior/Tech Lead Backend Engineer (Managed Kubernetes)",
+        "company": "Nebius",
+        "region": "International/Remote",
+        "score": 5,
+        "url": "https://www.arbeitnow.com/jobs/companies/nebius/senior-tech-lead-backend-engineer-managed-kubernetes-berlin-375741",
+        "draft": null
+      },
+      {
+        "title": "Kubernetes - GCP",
+        "company": "Infosys",
+        "region": "International/Remote",
+        "score": 7,
+        "url": "https://www.adzuna.co.uk/jobs/details/5210486781?utm_medium=api&utm_source=6d5208d3",
+        "draft": null
+      },
+      {
+        "title": "Growth Associate (all genders) - MUC - FT",
+        "company": "Lio",
+        "region": "International/Remote",
+        "score": 4,
+        "url": "https://www.arbeitnow.com/jobs/companies/lio/growth-associate-all-genders-muc-ft-munich-204252",
+        "draft": null
+      },
+      {
+        "title": "User Adoption & Product Communication Intern (all genders)",
+        "company": "Lio",
+        "region": "International/Remote",
+        "score": 4,
+        "url": "https://www.arbeitnow.com/jobs/companies/lio/user-adoption-product-communication-intern-all-genders-munich-31442",
+        "draft": null
+      },
+      {
+        "title": "Private Equity Intern Q1 2027",
+        "company": "CAPCELLENCE Management GmbH",
+        "region": "International/Remote",
+        "score": 4,
+        "url": "https://www.arbeitnow.com/jobs/companies/capcellence-management-gmbh/private-equity-intern-q1-2027-hamburg-21014",
+        "draft": null
+      }
+    ],
+    "connects": []
+  },
+  {
     "timestamp": "2026-12-12 04:51 UTC",
     "jobs": [
       {
@@ -270,52 +316,6 @@
         "region": "International/Remote",
         "score": 4,
         "url": "https://www.arbeitnow.com/jobs/companies/infraneo-deutschland-gmbh/junior-controller-potsdam-484379",
-        "draft": null
-      }
-    ],
-    "connects": []
-  },
-  {
-    "timestamp": "2026-12-08 22:50 UTC",
-    "jobs": [
-      {
-        "title": "Graduate E-commerce Executive",
-        "company": "Sand & Sky",
-        "region": "International/Remote",
-        "score": 5,
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/sand-sky/graduate-e-commerce-executive-london-265732",
-        "draft": null
-      },
-      {
-        "title": "HR People Ops Intern",
-        "company": "Signal Processing Engineer (RF Processing & Analytics)",
-        "region": "International/Remote",
-        "score": 5,
-        "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/hr-people-ops-intern-orly-304202",
-        "draft": null
-      },
-      {
-        "title": "Confirmed Site Reliability Engineer - GCP",
-        "company": "Doctrine",
-        "region": "International/Remote",
-        "score": 5,
-        "url": "https://www.arbeitnow.fr/jobs/companies/doctrine/confirmed-site-reliability-engineer-gcp-paris-477803",
-        "draft": null
-      },
-      {
-        "title": "Agentic AI Developer",
-        "company": "Alliance IT",
-        "region": "International/Remote",
-        "score": 7,
-        "url": "https://www.adzuna.com/land/ad/5990337491?se=rNP_0Fnz8RGDc8eY4TavbQ&utm_medium=api&utm_source=6d5208d3&v=EC8DB6F01E14D70C8446F60A9D3A11B24719D255",
-        "draft": null
-      },
-      {
-        "title": "AI Engineer intern (x/f/m) - Berlin",
-        "company": "Doctolib",
-        "region": "International/Remote",
-        "score": 4,
-        "url": "https://www.arbeitnow.com/jobs/companies/doctolib/ai-engineer-intern-berlin-67081",
         "draft": null
       }
     ],
