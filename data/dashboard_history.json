@@ -1,5 +1,51 @@
 [
   {
+    "timestamp": "2026-12-14 20:38 UTC",
+    "jobs": [
+      {
+        "title": "Kubernetes Administrator/Private Cloud Engineer (m/w/d)",
+        "company": "virtual7 GmbH",
+        "region": "International/Remote",
+        "score": 6,
+        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-kubernetes-administrator-private-cloud-engineer-karlsruhe-151416",
+        "draft": null
+      },
+      {
+        "title": "Intern/ Working Student Influencer & Performance Marketing \u2013 Dutch Market (m/f/d)",
+        "company": "everdrop GmbH",
+        "region": "International/Remote",
+        "score": 5,
+        "url": "https://www.arbeitnow.com/jobs/companies/everdrop-gmbh/intern-working-student-influencer-performance-marketing-dutch-market-munchen-203201",
+        "draft": null
+      },
+      {
+        "title": "Growth Associate - Performance Marketing (End-of-study internship)",
+        "company": "Voodoo",
+        "region": "International/Remote",
+        "score": 5,
+        "url": "https://www.arbeitnow.fr/jobs/companies/voodoo/growth-associate-performance-marketing-end-of-study-internship-paris-420859",
+        "draft": null
+      },
+      {
+        "title": "Forward Deployed AI Engineer (m/f/d) \u2013 Multi-Agent Systems & AI Venture Building",
+        "company": "advanced engineering GmbH",
+        "region": "International/Remote",
+        "score": 4,
+        "url": "https://www.arbeitnow.com/jobs/companies/advanced-engineering-gmbh/forward-deployed-ai-engineer-multi-agent-systems-ai-venture-building-munich-491290",
+        "draft": null
+      },
+      {
+        "title": "Data Engineer (m/w/d)",
+        "company": "HyPlus Technology GmbH",
+        "region": "International/Remote",
+        "score": 4,
+        "url": "https://www.arbeitnow.com/jobs/companies/hyplus-technology-gmbh/data-engineer-ratingen-276326",
+        "draft": null
+      }
+    ],
+    "connects": []
+  },
+  {
     "timestamp": "2026-12-14 02:58 UTC",
     "jobs": [
       {
@@ -270,52 +316,6 @@
         "region": "International/Remote",
         "score": 5,
         "url": "https://www.arbeitnow.nl/jobs/companies/the-trainee-company/junior-functioneel-beheerder-data-analist-den-bosch-3503",
-        "draft": null
-      }
-    ],
-    "connects": []
-  },
-  {
-    "timestamp": "2026-12-11 05:00 UTC",
-    "jobs": [
-      {
-        "title": "Lab Operations Associate",
-        "company": "Adaptyv",
-        "region": "International/Remote",
-        "score": 6,
-        "url": "https://www.arbeitnow.ch/jobs/companies/adaptyv/lab-operations-associate-lausanne-266225",
-        "draft": null
-      },
-      {
-        "title": "Business Operations (Intern / Working Student)",
-        "company": "Adaptyv",
-        "region": "International/Remote",
-        "score": 6,
-        "url": "https://www.arbeitnow.ch/jobs/companies/adaptyv/business-operations-intern-working-student-lausanne-347454",
-        "draft": null
-      },
-      {
-        "title": "Intern Solutions Engineer - DACH (AI x Greentech) (m/f/d)",
-        "company": "Reonic",
-        "region": "International/Remote",
-        "score": 5,
-        "url": "https://www.arbeitnow.com/jobs/companies/reonic/intern-solutions-engineer-dach-ai-x-greentech-berlin-227063",
-        "draft": null
-      },
-      {
-        "title": "Working Student / Intern \u2013 Talent Acquisition (m/f/d)",
-        "company": "Quantum-Systems GmbH",
-        "region": "International/Remote",
-        "score": 5,
-        "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/working-student-intern-talent-acquisition-gilching-426196",
-        "draft": null
-      },
-      {
-        "title": "Operations Associate",
-        "company": "Hargreaves Lansdown",
-        "region": "International/Remote",
-        "score": 5,
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/hargreaves-lansdown/operations-associate-bristol-59084",
         "draft": null
       }
     ],
