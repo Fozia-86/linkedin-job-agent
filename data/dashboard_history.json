@@ -1,5 +1,51 @@
 [
   {
+    "timestamp": "2026-12-16 20:37 UTC",
+    "jobs": [
+      {
+        "title": "Junior Applied AI Engineer (m/w/d)",
+        "company": "Artefactlinkedin",
+        "region": "International/Remote",
+        "score": 7,
+        "url": "https://www.arbeitnow.com/jobs/companies/artefactlinkedin/junior-applied-ai-engineer-berlin-berlin-hamburg-hamburg-munchen-bavaria-29645",
+        "draft": null
+      },
+      {
+        "title": "Junior Applied AI Engineer (m/w/d)",
+        "company": "Artefact",
+        "region": "International/Remote",
+        "score": 7,
+        "url": "https://www.arbeitnow.com/jobs/companies/artefact/junior-applied-ai-engineer-berlin-berlin-hamburg-hamburg-munchen-bavaria-467438",
+        "draft": null
+      },
+      {
+        "title": "Founder's Associate (m/w/d) Unternehmensnachfolge \u00b7 Werkstudent",
+        "company": "BRLN",
+        "region": "International/Remote",
+        "score": 6,
+        "url": "https://www.arbeitnow.com/jobs/companies/brln/founders-associate-unternehmensnachfolge-werkstudent-munich-268589",
+        "draft": null
+      },
+      {
+        "title": "Cloud Engineer (Multiple)",
+        "company": "Cloudscaler",
+        "region": "International/Remote",
+        "score": 6,
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/cloudscaler/cloud-engineer-multiple-aldgate-217093",
+        "draft": null
+      },
+      {
+        "title": "SMB Sales Junior Account Executive",
+        "company": "Wellhub",
+        "region": "International/Remote",
+        "score": 5,
+        "url": "https://www.arbeitnow.fr/jobs/companies/wellhub/smb-sales-junior-account-executive-paris-391690",
+        "draft": null
+      }
+    ],
+    "connects": []
+  },
+  {
     "timestamp": "2026-12-16 15:14 UTC",
     "jobs": [
       {
@@ -270,52 +316,6 @@
         "region": "International/Remote",
         "score": 6,
         "url": "https://www.adzuna.com/land/ad/5968223444?se=Nk0iMmr38RGtX7yeciEipw&utm_medium=api&utm_source=6d5208d3&v=63ED95B9F69BFCBE912CB53AD664A61F4346CBDA",
-        "draft": null
-      }
-    ],
-    "connects": []
-  },
-  {
-    "timestamp": "2026-12-13 18:56 UTC",
-    "jobs": [
-      {
-        "title": "Assistenz der Gesch\u00e4ftsf\u00fchrung / Founder's Associate (m/w/d)",
-        "company": "Peters und Partner",
-        "region": "International/Remote",
-        "score": 5,
-        "url": "https://www.arbeitnow.com/jobs/companies/peters-und-partner/assistenz-der-geschaftsfuhrung-founders-associate-reichartshausen-81225",
-        "draft": null
-      },
-      {
-        "title": "Founder's Associate",
-        "company": "Comena",
-        "region": "International/Remote",
-        "score": 4,
-        "url": "https://www.arbeitnow.com/jobs/companies/comena/founders-associate-munich-416863",
-        "draft": null
-      },
-      {
-        "title": "Founder's Associate Intern",
-        "company": "Comena",
-        "region": "International/Remote",
-        "score": 4,
-        "url": "https://www.arbeitnow.com/jobs/companies/comena/founders-associate-intern-munich-352237",
-        "draft": null
-      },
-      {
-        "title": "Machine Learning Engineer",
-        "company": "Faculty",
-        "region": "International/Remote",
-        "score": 4,
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/faculty/machine-learning-engineer-london-483744",
-        "draft": null
-      },
-      {
-        "title": "Google Cloud Platform Engineer",
-        "company": "Kaizo",
-        "region": "International/Remote",
-        "score": 4,
-        "url": "https://www.arbeitnow.nl/jobs/companies/kaizo/google-cloud-platform-engineer-amsterdam-79823",
         "draft": null
       }
     ],
