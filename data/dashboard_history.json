@@ -1,5 +1,51 @@
 [
   {
+    "timestamp": "2026-12-18 17:08 UTC",
+    "jobs": [
+      {
+        "title": "(Junior) Data Engineer & Consultant (m/w/d)",
+        "company": "neonto",
+        "region": "International/Remote",
+        "score": 6,
+        "url": "https://www.arbeitnow.com/jobs/companies/neonto/junior-data-engineer-consultant-cologne-351592",
+        "draft": null
+      },
+      {
+        "title": "AI Engineer Traineeship",
+        "company": "dept",
+        "region": "International/Remote",
+        "score": 6,
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/dept/ai-engineer-traineeship-netherlands-284383",
+        "draft": null
+      },
+      {
+        "title": "AI Engineer Traineeship",
+        "company": "dept",
+        "region": "International/Remote",
+        "score": 6,
+        "url": "https://www.arbeitnow.nl/jobs/companies/dept/ai-engineer-traineeship-united-kingdom-227144",
+        "draft": null
+      },
+      {
+        "title": "(Junior) Embedded Software Engineer \u2013 Platform (m/w/d)",
+        "company": "Alpineeagle",
+        "region": "International/Remote",
+        "score": 5,
+        "url": "https://www.arbeitnow.com/jobs/companies/alpineeagle/junior-embedded-software-engineer-platform-karlsruhe-baden-wurttemberg-munchen-bavaria-338074",
+        "draft": null
+      },
+      {
+        "title": "Python AI Cloud Engineer (Contract)",
+        "company": "Xdesign",
+        "region": "International/Remote",
+        "score": 5,
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/xdesign/python-ai-cloud-engineer-contract-269979",
+        "draft": null
+      }
+    ],
+    "connects": []
+  },
+  {
     "timestamp": "2026-12-18 10:26 UTC",
     "jobs": [
       {
@@ -270,52 +316,6 @@
         "region": "International/Remote",
         "score": 5,
         "url": "https://remoteOK.com/remote-jobs/remote-advertising-content-intern-benzinga-1138882",
-        "draft": null
-      }
-    ],
-    "connects": []
-  },
-  {
-    "timestamp": "2026-12-16 00:09 UTC",
-    "jobs": [
-      {
-        "title": "Junior Backend Engineer (all genders) - Berlin (hybrid)",
-        "company": "Linro",
-        "region": "International/Remote",
-        "score": 11,
-        "url": "https://www.arbeitnow.com/jobs/companies/linro/junior-backend-engineer-all-genders-berlin-hybrid-448170",
-        "draft": null
-      },
-      {
-        "title": "Data & AI Solutions Architect (GCP)",
-        "company": "International Business Solutions Consulting Limited",
-        "region": "International/Remote",
-        "score": 10,
-        "url": "https://www.adzuna.co.uk/jobs/details/5974397376?utm_medium=api&utm_source=6d5208d3",
-        "draft": null
-      },
-      {
-        "title": "Backend Engineer (80-100%), (W/M/D)",
-        "company": "SPOUD AG",
-        "region": "International/Remote",
-        "score": 6,
-        "url": "https://www.arbeitnow.ch/jobs/companies/spoud-ag/backend-engineer-80-100-bern-301641",
-        "draft": null
-      },
-      {
-        "title": "Junior Data Analyst",
-        "company": "Careerstrengo",
-        "region": "International/Remote",
-        "score": 6,
-        "url": "https://www.arbeitnow.nl/jobs/companies/careerstrengo/junior-data-analyst-utrecht-423579",
-        "draft": null
-      },
-      {
-        "title": "Working Student (m/w/d) \u2013 AI Developer",
-        "company": "Cyber Insight GmbH",
-        "region": "International/Remote",
-        "score": 5,
-        "url": "https://www.arbeitnow.com/jobs/companies/cyber-insight-gmbh/working-student-ai-developer-berlin-277420",
         "draft": null
       }
     ],
