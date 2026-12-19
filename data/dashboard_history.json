@@ -1,5 +1,51 @@
 [
   {
+    "timestamp": "2026-12-19 09:56 UTC",
+    "jobs": [
+      {
+        "title": "Kubernetes Administrator/Private Cloud Engineer (m/w/d)",
+        "company": "virtual7 GmbH",
+        "region": "International/Remote",
+        "score": 6,
+        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-kubernetes-administrator-private-cloud-engineer-karlsruhe-239044",
+        "draft": null
+      },
+      {
+        "title": "Safety Engineer (Backend Leaning)",
+        "company": "ElevenLabs",
+        "region": "International/Remote",
+        "score": 5,
+        "url": "https://remoteOK.com/remote-jobs/remote-safety-engineer-backend-leaning-elevenlabs-1138972",
+        "draft": null
+      },
+      {
+        "title": "Agentic AI Developer",
+        "company": "Alliance IT",
+        "region": "International/Remote",
+        "score": 7,
+        "url": "https://www.adzuna.com/land/ad/5990337491?se=8ArAbZL78RGfLuwQO5t2CQ&utm_medium=api&utm_source=6d5208d3&v=EC8DB6F01E14D70C8446F60A9D3A11B24719D255",
+        "draft": null
+      },
+      {
+        "title": "Intern (m/f/d) Solution Management - AI & Emerging Technologies",
+        "company": "Primion Technology GmbH",
+        "region": "International/Remote",
+        "score": 4,
+        "url": "https://www.arbeitnow.com/jobs/companies/primion-technology-gmbh/intern-solution-management-ai-emerging-technologies-berlin-268111",
+        "draft": null
+      },
+      {
+        "title": "(Junior) Account Executive (m/w/d)",
+        "company": "Eye Security",
+        "region": "International/Remote",
+        "score": 4,
+        "url": "https://www.arbeitnow.com/jobs/companies/eye-security/junior-account-executive-berlin-52289",
+        "draft": null
+      }
+    ],
+    "connects": []
+  },
+  {
     "timestamp": "2026-12-18 17:08 UTC",
     "jobs": [
       {
@@ -270,52 +316,6 @@
         "region": "International/Remote",
         "score": 5,
         "url": "https://www.arbeitnow.fr/jobs/companies/voodoo/growth-associate-playable-ads-strategy-end-of-study-internship-paris-238870",
-        "draft": null
-      }
-    ],
-    "connects": []
-  },
-  {
-    "timestamp": "2026-12-16 05:25 UTC",
-    "jobs": [
-      {
-        "title": "Lab Operations Associate",
-        "company": "Adaptyv",
-        "region": "International/Remote",
-        "score": 6,
-        "url": "https://www.arbeitnow.ch/jobs/companies/adaptyv/lab-operations-associate-lausanne-257833",
-        "draft": null
-      },
-      {
-        "title": "Business Operations (Intern / Working Student)",
-        "company": "Adaptyv",
-        "region": "International/Remote",
-        "score": 6,
-        "url": "https://www.arbeitnow.ch/jobs/companies/adaptyv/business-operations-intern-working-student-lausanne-471383",
-        "draft": null
-      },
-      {
-        "title": "Engineering - Internal AI Transformation",
-        "company": "ElevenLabs",
-        "region": "International/Remote",
-        "score": 5,
-        "url": "https://remoteOK.com/remote-jobs/remote-engineering-internal-ai-transformation-elevenlabs-1138974",
-        "draft": null
-      },
-      {
-        "title": "Safety Engineer (Backend Leaning)",
-        "company": "ElevenLabs",
-        "region": "International/Remote",
-        "score": 5,
-        "url": "https://remoteOK.com/remote-jobs/remote-safety-engineer-backend-leaning-elevenlabs-1138972",
-        "draft": null
-      },
-      {
-        "title": "Advertising Content Intern",
-        "company": "Benzinga",
-        "region": "International/Remote",
-        "score": 5,
-        "url": "https://remoteOK.com/remote-jobs/remote-advertising-content-intern-benzinga-1138882",
         "draft": null
       }
     ],
