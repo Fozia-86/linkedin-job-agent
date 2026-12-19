@@ -1,5 +1,43 @@
 [
   {
+    "timestamp": "2026-12-19 16:17 UTC",
+    "jobs": [
+      {
+        "title": "AI Agentic Engineer Gemini ADK MCP Remote",
+        "company": "Ensisinfo Inc",
+        "region": "International/Remote",
+        "score": 7,
+        "url": "https://www.adzuna.com/land/ad/6011368189?se=xtKausf78RGV-5U-CWbxGA&utm_medium=api&utm_source=6d5208d3&v=3F26CD0005821A806D3F0603D8AD28A4114B9D74",
+        "draft": null
+      },
+      {
+        "title": "Junior Implementation Associate \u2013 Phone Assistant (x/f/m)",
+        "company": "Doctolib",
+        "region": "International/Remote",
+        "score": 4,
+        "url": "https://www.arbeitnow.com/jobs/companies/doctolib/junior-implementation-associate-phone-assistant-berlin-29925",
+        "draft": null
+      },
+      {
+        "title": "Junior Technical Onboarding Engineer \u2013 AI Phone Assistant (x/f/m)",
+        "company": "Doctolib",
+        "region": "International/Remote",
+        "score": 4,
+        "url": "https://www.arbeitnow.com/jobs/companies/doctolib/junior-technical-onboarding-engineer-ai-phone-assistant-berlin-300284",
+        "draft": null
+      },
+      {
+        "title": "Growth Management Intern (w/m/d)",
+        "company": "Liqid Lig",
+        "region": "International/Remote",
+        "score": 4,
+        "url": "https://www.arbeitnow.com/jobs/companies/liqid-lig/growth-management-intern-berlin-363237",
+        "draft": null
+      }
+    ],
+    "connects": []
+  },
+  {
     "timestamp": "2026-12-19 09:56 UTC",
     "jobs": [
       {
@@ -270,52 +308,6 @@
         "region": "International/Remote",
         "score": 5,
         "url": "https://www.arbeitnow.fr/jobs/companies/wellhub/smb-sales-junior-account-executive-paris-391690",
-        "draft": null
-      }
-    ],
-    "connects": []
-  },
-  {
-    "timestamp": "2026-12-16 15:14 UTC",
-    "jobs": [
-      {
-        "title": "Graduate Digital Designer",
-        "company": "Quantum",
-        "region": "International/Remote",
-        "score": 6,
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/quantum/graduate-digital-designer-london-82213",
-        "draft": null
-      },
-      {
-        "title": "(Junior) Associate to the CEO (m/f/d)",
-        "company": "HiSERV GmbH",
-        "region": "International/Remote",
-        "score": 5,
-        "url": "https://www.arbeitnow.com/jobs/companies/hiserv-gmbh/junior-associate-to-the-ceo-schonefeld-202217",
-        "draft": null
-      },
-      {
-        "title": "Safety Engineer (Backend Leaning)",
-        "company": "Elevenlabs",
-        "region": "International/Remote",
-        "score": 5,
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/elevenlabs/safety-engineer-backend-leaning-united-kingdom-56172",
-        "draft": null
-      },
-      {
-        "title": "Engineering - Internal AI Transformation",
-        "company": "Elevenlabs",
-        "region": "International/Remote",
-        "score": 5,
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/elevenlabs/engineering-internal-ai-transformation-united-kingdom-425636",
-        "draft": null
-      },
-      {
-        "title": "Growth Associate - Playable Ads strategy (End-of-study internship)",
-        "company": "Voodoo",
-        "region": "International/Remote",
-        "score": 5,
-        "url": "https://www.arbeitnow.fr/jobs/companies/voodoo/growth-associate-playable-ads-strategy-end-of-study-internship-paris-238870",
         "draft": null
       }
     ],
