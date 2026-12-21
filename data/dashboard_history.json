@@ -1,5 +1,51 @@
 [
   {
+    "timestamp": "2026-12-21 20:37 UTC",
+    "jobs": [
+      {
+        "title": "Agentic AI Software Engineer",
+        "company": "Machine Learning Reply",
+        "region": "International/Remote",
+        "score": 7,
+        "url": "https://www.arbeitnow.com/jobs/companies/machine-learning-reply/agentic-ai-software-engineer-munich-309568",
+        "draft": null
+      },
+      {
+        "title": "Junior Data Engineer (m/w/d) \u2013 Schwerpunkt Data Warehouse und KI",
+        "company": "OSCAR GmbH",
+        "region": "International/Remote",
+        "score": 7,
+        "url": "https://www.arbeitnow.com/jobs/companies/oscar-gmbh/junior-data-engineer-schwerpunkt-data-warehouse-und-ki-cologne-370005",
+        "draft": null
+      },
+      {
+        "title": "Investment Team Intern (m/w/d)",
+        "company": "Taxforce",
+        "region": "International/Remote",
+        "score": 5,
+        "url": "https://www.arbeitnow.com/jobs/companies/taxforce/investment-team-intern-berlin-371675",
+        "draft": null
+      },
+      {
+        "title": "Growth Intern (m/w/d) - Start-Up",
+        "company": "Taxforce",
+        "region": "International/Remote",
+        "score": 5,
+        "url": "https://www.arbeitnow.com/jobs/companies/taxforce/growth-intern-start-up-berlin-28877",
+        "draft": null
+      },
+      {
+        "title": "Tax Operations Intern",
+        "company": "Taxforce",
+        "region": "International/Remote",
+        "score": 5,
+        "url": "https://www.arbeitnow.com/jobs/companies/taxforce/tax-operations-intern-berlin-2879",
+        "draft": null
+      }
+    ],
+    "connects": []
+  },
+  {
     "timestamp": "2026-12-21 11:39 UTC",
     "jobs": [
       {
@@ -238,52 +284,6 @@
         "region": "International/Remote",
         "score": 5,
         "url": "https://www.arbeitnow.co.uk/jobs/companies/xdesign/python-ai-cloud-engineer-contract-269979",
-        "draft": null
-      }
-    ],
-    "connects": []
-  },
-  {
-    "timestamp": "2026-12-18 10:26 UTC",
-    "jobs": [
-      {
-        "title": "Junior Forward Deployed Engineer",
-        "company": "Scoreplay",
-        "region": "International/Remote",
-        "score": 6,
-        "url": "https://www.arbeitnow.fr/jobs/companies/scoreplay/junior-forward-deployed-engineer-paris-77284",
-        "draft": null
-      },
-      {
-        "title": "Junior Cloud DevOps Engineer (Azure) (m/w/d)",
-        "company": "itnetX (Switzerland) AG",
-        "region": "International/Remote",
-        "score": 6,
-        "url": "https://www.arbeitnow.ch/jobs/companies/itnetx-switzerland-ag/junior-cloud-devops-engineer-azure-opfikon-145006",
-        "draft": null
-      },
-      {
-        "title": "GCP Gemini AI Developer",
-        "company": "CoSourcing Partners",
-        "region": "International/Remote",
-        "score": 8,
-        "url": "https://www.adzuna.com/details/5805802547?utm_medium=api&utm_source=6d5208d3",
-        "draft": null
-      },
-      {
-        "title": "SMB Sales Junior Account Executive",
-        "company": "gympass",
-        "region": "International/Remote",
-        "score": 5,
-        "url": "https://www.arbeitnow.fr/jobs/companies/gympass/smb-sales-junior-account-executive-287875",
-        "draft": null
-      },
-      {
-        "title": "Research Internship",
-        "company": "Remanence",
-        "region": "International/Remote",
-        "score": 5,
-        "url": "https://www.arbeitnow.fr/jobs/companies/remanence/research-internship-paris-196727",
         "draft": null
       }
     ],
