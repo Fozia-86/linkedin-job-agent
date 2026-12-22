@@ -1,5 +1,51 @@
 [
   {
+    "timestamp": "2026-12-22 11:15 UTC",
+    "jobs": [
+      {
+        "title": "Founder's Associate (Working Student, German-Speaking)",
+        "company": "enmit",
+        "region": "International/Remote",
+        "score": 6,
+        "url": "https://www.arbeitnow.com/jobs/companies/enmit/founders-associate-working-student-german-speaking-munich-66132",
+        "draft": null
+      },
+      {
+        "title": "Project Management (PMO) Intern / Working Student (All Genders)",
+        "company": "Skdse",
+        "region": "International/Remote",
+        "score": 5,
+        "url": "https://www.arbeitnow.com/jobs/companies/skdse/project-management-pmo-intern-working-student-all-genders-munich-bavaria-266682",
+        "draft": null
+      },
+      {
+        "title": "Category Management - Future Leaders Graduate Program",
+        "company": "Teampicnic",
+        "region": "International/Remote",
+        "score": 5,
+        "url": "https://www.arbeitnow.nl/jobs/companies/teampicnic/category-management-future-leaders-graduate-program-amsterdam-405857",
+        "draft": null
+      },
+      {
+        "title": "Agentic AI Developer",
+        "company": "Alliance IT",
+        "region": "International/Remote",
+        "score": 7,
+        "url": "https://www.adzuna.com/land/ad/6016269743?se=PAeJ_fj98RG1huv9FxMNRw&utm_medium=api&utm_source=6d5208d3&v=AC269AAA69D7FE9DCF92045DCF5E91039ABF5DC0",
+        "draft": null
+      },
+      {
+        "title": "Founder's Associate (Intern, German-Speaking)",
+        "company": "enmit",
+        "region": "International/Remote",
+        "score": 4,
+        "url": "https://www.arbeitnow.com/jobs/companies/enmit/founders-associate-intern-german-speaking-munich-389033",
+        "draft": null
+      }
+    ],
+    "connects": []
+  },
+  {
     "timestamp": "2026-12-21 20:37 UTC",
     "jobs": [
       {
@@ -238,52 +284,6 @@
         "region": "International/Remote",
         "score": 4,
         "url": "https://www.arbeitnow.com/jobs/companies/eye-security/junior-account-executive-berlin-52289",
-        "draft": null
-      }
-    ],
-    "connects": []
-  },
-  {
-    "timestamp": "2026-12-18 17:08 UTC",
-    "jobs": [
-      {
-        "title": "(Junior) Data Engineer & Consultant (m/w/d)",
-        "company": "neonto",
-        "region": "International/Remote",
-        "score": 6,
-        "url": "https://www.arbeitnow.com/jobs/companies/neonto/junior-data-engineer-consultant-cologne-351592",
-        "draft": null
-      },
-      {
-        "title": "AI Engineer Traineeship",
-        "company": "dept",
-        "region": "International/Remote",
-        "score": 6,
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/dept/ai-engineer-traineeship-netherlands-284383",
-        "draft": null
-      },
-      {
-        "title": "AI Engineer Traineeship",
-        "company": "dept",
-        "region": "International/Remote",
-        "score": 6,
-        "url": "https://www.arbeitnow.nl/jobs/companies/dept/ai-engineer-traineeship-united-kingdom-227144",
-        "draft": null
-      },
-      {
-        "title": "(Junior) Embedded Software Engineer \u2013 Platform (m/w/d)",
-        "company": "Alpineeagle",
-        "region": "International/Remote",
-        "score": 5,
-        "url": "https://www.arbeitnow.com/jobs/companies/alpineeagle/junior-embedded-software-engineer-platform-karlsruhe-baden-wurttemberg-munchen-bavaria-338074",
-        "draft": null
-      },
-      {
-        "title": "Python AI Cloud Engineer (Contract)",
-        "company": "Xdesign",
-        "region": "International/Remote",
-        "score": 5,
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/xdesign/python-ai-cloud-engineer-contract-269979",
         "draft": null
       }
     ],
