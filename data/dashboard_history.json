@@ -1,5 +1,51 @@
 [
   {
+    "timestamp": "2026-12-22 18:32 UTC",
+    "jobs": [
+      {
+        "title": "Commercial Legal Intern",
+        "company": "Ledger",
+        "region": "International/Remote",
+        "score": 5,
+        "url": "https://www.arbeitnow.fr/jobs/companies/ledger/commercial-legal-intern-paris-441110",
+        "draft": null
+      },
+      {
+        "title": "Frontend Engineer",
+        "company": "Airalo",
+        "region": "International/Remote",
+        "score": 4,
+        "url": "https://remoteOK.com/remote-jobs/remote-frontend-engineer-airalo-1139369",
+        "draft": null
+      },
+      {
+        "title": "Founders Associate CPO Office",
+        "company": "SPiNE GmbH",
+        "region": "International/Remote",
+        "score": 4,
+        "url": "https://www.arbeitnow.com/jobs/companies/spine-gmbh/founders-associate-cpo-office-munich-176061",
+        "draft": null
+      },
+      {
+        "title": "Sales Associate",
+        "company": "Humaans",
+        "region": "International/Remote",
+        "score": 4,
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/humaans/sales-associate-london-66487",
+        "draft": null
+      },
+      {
+        "title": "Customer Care Operations Intern (EN & FR Speaker)",
+        "company": "MakiPeople",
+        "region": "International/Remote",
+        "score": 4,
+        "url": "https://www.arbeitnow.fr/jobs/companies/makipeople/customer-care-operations-intern-en-fr-speaker-paris-240244",
+        "draft": null
+      }
+    ],
+    "connects": []
+  },
+  {
     "timestamp": "2026-12-22 11:15 UTC",
     "jobs": [
       {
@@ -238,52 +284,6 @@
         "region": "International/Remote",
         "score": 4,
         "url": "https://www.arbeitnow.com/jobs/companies/liqid-lig/growth-management-intern-berlin-363237",
-        "draft": null
-      }
-    ],
-    "connects": []
-  },
-  {
-    "timestamp": "2026-12-19 09:56 UTC",
-    "jobs": [
-      {
-        "title": "Kubernetes Administrator/Private Cloud Engineer (m/w/d)",
-        "company": "virtual7 GmbH",
-        "region": "International/Remote",
-        "score": 6,
-        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-kubernetes-administrator-private-cloud-engineer-karlsruhe-239044",
-        "draft": null
-      },
-      {
-        "title": "Safety Engineer (Backend Leaning)",
-        "company": "ElevenLabs",
-        "region": "International/Remote",
-        "score": 5,
-        "url": "https://remoteOK.com/remote-jobs/remote-safety-engineer-backend-leaning-elevenlabs-1138972",
-        "draft": null
-      },
-      {
-        "title": "Agentic AI Developer",
-        "company": "Alliance IT",
-        "region": "International/Remote",
-        "score": 7,
-        "url": "https://www.adzuna.com/land/ad/5990337491?se=8ArAbZL78RGfLuwQO5t2CQ&utm_medium=api&utm_source=6d5208d3&v=EC8DB6F01E14D70C8446F60A9D3A11B24719D255",
-        "draft": null
-      },
-      {
-        "title": "Intern (m/f/d) Solution Management - AI & Emerging Technologies",
-        "company": "Primion Technology GmbH",
-        "region": "International/Remote",
-        "score": 4,
-        "url": "https://www.arbeitnow.com/jobs/companies/primion-technology-gmbh/intern-solution-management-ai-emerging-technologies-berlin-268111",
-        "draft": null
-      },
-      {
-        "title": "(Junior) Account Executive (m/w/d)",
-        "company": "Eye Security",
-        "region": "International/Remote",
-        "score": 4,
-        "url": "https://www.arbeitnow.com/jobs/companies/eye-security/junior-account-executive-berlin-52289",
         "draft": null
       }
     ],
