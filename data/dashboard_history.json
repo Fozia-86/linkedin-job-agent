@@ -1,5 +1,51 @@
 [
   {
+    "timestamp": "2026-12-23 18:27 UTC",
+    "jobs": [
+      {
+        "title": "Consultant Hybrid Cloud & Agentic AI (all genders)",
+        "company": "Accenture",
+        "region": "International/Remote",
+        "score": 8,
+        "url": "https://www.arbeitnow.com/jobs/companies/accenture/consultant-hybrid-cloud-agentic-ai-all-genders-frankfurt-am-main-329602",
+        "draft": null
+      },
+      {
+        "title": "Praktikum / Werkstudent:in (m/w/d) Founder's Associate (AI, Content & Growth)",
+        "company": "Grannel",
+        "region": "International/Remote",
+        "score": 6,
+        "url": "https://www.arbeitnow.com/jobs/companies/grannel/praktikum-werkstudentin-founders-associate-ai-content-growth-munich-100626",
+        "draft": null
+      },
+      {
+        "title": "Talent Acquisition Intern",
+        "company": "Zefir",
+        "region": "International/Remote",
+        "score": 6,
+        "url": "https://www.arbeitnow.fr/jobs/companies/zefir/talent-acquisition-intern-paris-482396",
+        "draft": null
+      },
+      {
+        "title": "Stage - Assistant.e Planneur.euse Strat\u00e9gique Junior",
+        "company": "We Are Social 1",
+        "region": "International/Remote",
+        "score": 5,
+        "url": "https://www.arbeitnow.fr/jobs/companies/we-are-social-1/stage-assistante-planneureuse-strategique-junior-paris-159959",
+        "draft": null
+      },
+      {
+        "title": "Associate Transformation (m/w/d)",
+        "company": "ConMendo GmbH",
+        "region": "International/Remote",
+        "score": 4,
+        "url": "https://www.arbeitnow.com/jobs/companies/conmendo-gmbh/associate-transformation-frankfurt-am-main-367483",
+        "draft": null
+      }
+    ],
+    "connects": []
+  },
+  {
     "timestamp": "2026-12-23 11:19 UTC",
     "jobs": [
       {
@@ -262,36 +308,6 @@
         "region": "International/Remote",
         "score": 4,
         "url": "https://www.arbeitnow.co.uk/jobs/companies/menlosecurity/ai-systems-engineer-bracknell-252863",
-        "draft": null
-      }
-    ],
-    "connects": []
-  },
-  {
-    "timestamp": "2026-12-20 09:59 UTC",
-    "jobs": [
-      {
-        "title": "Python Backend Engineer",
-        "company": "Teampicnic",
-        "region": "International/Remote",
-        "score": 6,
-        "url": "https://www.arbeitnow.nl/jobs/companies/teampicnic/python-backend-engineer-amsterdam-166235",
-        "draft": null
-      },
-      {
-        "title": "Junior Pension Fund Accountant",
-        "company": "SwissPeak Partners GmbH",
-        "region": "International/Remote",
-        "score": 5,
-        "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/junior-pension-fund-accountant-geneve-206101",
-        "draft": null
-      },
-      {
-        "title": "AI & LLM Internship (Remote)",
-        "company": "Springer Capital",
-        "region": "International/Remote",
-        "score": 5,
-        "url": "https://www.adzuna.co.uk/jobs/details/5997194547?utm_medium=api&utm_source=6d5208d3",
         "draft": null
       }
     ],
