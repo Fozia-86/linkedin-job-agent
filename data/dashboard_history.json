@@ -1,5 +1,51 @@
 [
   {
+    "timestamp": "2026-12-24 18:06 UTC",
+    "jobs": [
+      {
+        "title": "AI Software Engineer (F/H/NB)",
+        "company": "SFEIR",
+        "region": "International/Remote",
+        "score": 6,
+        "url": "https://www.arbeitnow.fr/jobs/companies/sfeir/ai-software-engineer-b-toulouse-391696",
+        "draft": null
+      },
+      {
+        "title": "Staff Engineer Platform",
+        "company": "Malt",
+        "region": "International/Remote",
+        "score": 6,
+        "url": "https://www.arbeitnow.fr/jobs/companies/malt/staff-engineer-platform-paris-3343",
+        "draft": null
+      },
+      {
+        "title": "Testing Intern (m/f/d)",
+        "company": "Neuverge Tron",
+        "region": "International/Remote",
+        "score": 5,
+        "url": "https://www.arbeitnow.com/jobs/companies/neuverge-tron/testing-intern-munich-240127",
+        "draft": null
+      },
+      {
+        "title": "Seller Operations & Business Development Intern",
+        "company": "Backmarket",
+        "region": "International/Remote",
+        "score": 5,
+        "url": "https://www.arbeitnow.fr/jobs/companies/backmarket/seller-operations-business-development-intern-paris-213670",
+        "draft": null
+      },
+      {
+        "title": "Junior Analyst \u2013 Trading & Best Execution",
+        "company": "Philos & Partners Ltd.",
+        "region": "International/Remote",
+        "score": 5,
+        "url": "https://www.arbeitnow.ch/jobs/companies/philos-partners-ltd/junior-analyst-trading-best-execution-zurich-481404",
+        "draft": null
+      }
+    ],
+    "connects": []
+  },
+  {
     "timestamp": "2026-12-24 11:18 UTC",
     "jobs": [
       {
@@ -270,52 +316,6 @@
         "region": "International/Remote",
         "score": 5,
         "url": "https://www.arbeitnow.com/jobs/companies/taxforce/tax-operations-intern-berlin-2879",
-        "draft": null
-      }
-    ],
-    "connects": []
-  },
-  {
-    "timestamp": "2026-12-21 11:39 UTC",
-    "jobs": [
-      {
-        "title": "Data Scientist Internship",
-        "company": "Pigment",
-        "region": "International/Remote",
-        "score": 8,
-        "url": "https://www.arbeitnow.fr/jobs/companies/pigment/data-scientist-internship-paris-43380",
-        "draft": null
-      },
-      {
-        "title": "Internship - Software Engineer (Back, Fullstack)",
-        "company": "Pigment",
-        "region": "International/Remote",
-        "score": 7,
-        "url": "https://www.arbeitnow.fr/jobs/companies/pigment/internship-software-engineer-back-fullstack-paris-265598",
-        "draft": null
-      },
-      {
-        "title": "Machine Learning Engineer | Practice IA",
-        "company": "MARGO",
-        "region": "International/Remote",
-        "score": 6,
-        "url": "https://www.arbeitnow.fr/jobs/companies/margo/machine-learning-engineer-practice-ia-paris-369071",
-        "draft": null
-      },
-      {
-        "title": "AI Engineer (GenAI & LLM) | Practice IA",
-        "company": "MARGO",
-        "region": "International/Remote",
-        "score": 6,
-        "url": "https://www.arbeitnow.fr/jobs/companies/margo/ai-engineer-genai-llm-practice-ia-paris-369117",
-        "draft": null
-      },
-      {
-        "title": "Junior Data & Automation Engineer",
-        "company": "Pigment",
-        "region": "International/Remote",
-        "score": 5,
-        "url": "https://www.arbeitnow.fr/jobs/companies/pigment/junior-data-automation-engineer-paris-56956",
         "draft": null
       }
     ],
