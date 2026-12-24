@@ -1,5 +1,51 @@
 [
   {
+    "timestamp": "2026-12-24 11:18 UTC",
+    "jobs": [
+      {
+        "title": "Forward Deployed Engineer \u2013 Google Cloud & Gemini Enterprise",
+        "company": "SFEIR",
+        "region": "International/Remote",
+        "score": 14,
+        "url": "https://www.arbeitnow.fr/jobs/companies/sfeir/forward-deployed-engineer-google-cloud-gemini-enterprise-paris-478574",
+        "draft": null
+      },
+      {
+        "title": "Forward Deployed Engineer \u2013 Agentic AI",
+        "company": "SFEIR",
+        "region": "International/Remote",
+        "score": 7,
+        "url": "https://www.arbeitnow.fr/jobs/companies/sfeir/forward-deployed-engineer-agentic-ai-paris-306700",
+        "draft": null
+      },
+      {
+        "title": "Backend Engineer (Junior-Mid Level)",
+        "company": "Clearscoretechnologylimited",
+        "region": "International/Remote",
+        "score": 6,
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/clearscoretechnologylimited/backend-engineer-junior-mid-level-london-75333",
+        "draft": null
+      },
+      {
+        "title": "Senior Engineering Manager - Compliance",
+        "company": "Malt",
+        "region": "International/Remote",
+        "score": 6,
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/malt/senior-engineering-manager-compliance-london-270629",
+        "draft": null
+      },
+      {
+        "title": "AI Software Engineer (F/H/NB)",
+        "company": "SFEIR",
+        "region": "International/Remote",
+        "score": 6,
+        "url": "https://www.arbeitnow.fr/jobs/companies/sfeir/ai-software-engineer-b-bordeaux-777",
+        "draft": null
+      }
+    ],
+    "connects": []
+  },
+  {
     "timestamp": "2026-12-23 18:27 UTC",
     "jobs": [
       {
@@ -270,44 +316,6 @@
         "region": "International/Remote",
         "score": 5,
         "url": "https://www.arbeitnow.fr/jobs/companies/pigment/junior-data-automation-engineer-paris-56956",
-        "draft": null
-      }
-    ],
-    "connects": []
-  },
-  {
-    "timestamp": "2026-12-20 16:33 UTC",
-    "jobs": [
-      {
-        "title": "Masterarbeit/Werkstudent \u2013 Agentic AI & Multi-Agenten-Systeme (m/w/d)",
-        "company": "cbs Corporate Business Solutions GmbH",
-        "region": "International/Remote",
-        "score": 6,
-        "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/masterarbeit-werkstudent-agentic-ai-multi-agenten-systeme-heidelberg-17564",
-        "draft": null
-      },
-      {
-        "title": "Kubernetes - GCP",
-        "company": "Infosys",
-        "region": "International/Remote",
-        "score": 7,
-        "url": "https://www.adzuna.co.uk/jobs/details/5210486781?utm_medium=api&utm_source=6d5208d3",
-        "draft": null
-      },
-      {
-        "title": "Associate, Data Engineering, UK (Entry Level)",
-        "company": "wppmedia",
-        "region": "International/Remote",
-        "score": 4,
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/wppmedia/associate-data-engineering-uk-entry-level-london-219692",
-        "draft": null
-      },
-      {
-        "title": "AI Systems Engineer",
-        "company": "Menlosecurity",
-        "region": "International/Remote",
-        "score": 4,
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/menlosecurity/ai-systems-engineer-bracknell-252863",
         "draft": null
       }
     ],
