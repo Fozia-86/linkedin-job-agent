@@ -1,5 +1,51 @@
 [
   {
+    "timestamp": "2026-12-25 18:07 UTC",
+    "jobs": [
+      {
+        "title": "Founder Associate Intern (AI-First Startup)",
+        "company": "HeyEla AI AG",
+        "region": "International/Remote",
+        "score": 6,
+        "url": "https://www.arbeitnow.ch/jobs/companies/heyela-ai-ag/founder-associate-intern-ai-first-startup-zurich-432965",
+        "draft": null
+      },
+      {
+        "title": "Copywriter | German | Junior",
+        "company": "Nord Security",
+        "region": "International/Remote",
+        "score": 5,
+        "url": "https://www.arbeitnow.com/jobs/companies/nord-security/copywriter-german-junior-berlin-483984",
+        "draft": null
+      },
+      {
+        "title": "Founder Associate (m/w/d) \u2013 rechte Hand des Gr\u00fcnders",
+        "company": "EuBiA",
+        "region": "International/Remote",
+        "score": 4,
+        "url": "https://www.arbeitnow.com/jobs/companies/eubia/founder-associate-rechte-hand-des-grunders-dusseldorf-2532",
+        "draft": null
+      },
+      {
+        "title": "(Junior) UX/UI Designer (m/w/d)",
+        "company": "ABRIO GmbH",
+        "region": "International/Remote",
+        "score": 4,
+        "url": "https://www.arbeitnow.com/jobs/companies/abrio-gmbh/junior-ux-ui-designer-frankfurt-84620",
+        "draft": null
+      },
+      {
+        "title": "Growth Associate Intern (all genders)",
+        "company": "Lio",
+        "region": "International/Remote",
+        "score": 4,
+        "url": "https://www.arbeitnow.com/jobs/companies/lio/growth-associate-intern-all-genders-munich-340220",
+        "draft": null
+      }
+    ],
+    "connects": []
+  },
+  {
     "timestamp": "2026-12-25 11:25 UTC",
     "jobs": [
       {
@@ -270,52 +316,6 @@
         "region": "International/Remote",
         "score": 4,
         "url": "https://www.arbeitnow.fr/jobs/companies/makipeople/customer-care-operations-intern-en-fr-speaker-paris-240244",
-        "draft": null
-      }
-    ],
-    "connects": []
-  },
-  {
-    "timestamp": "2026-12-22 11:15 UTC",
-    "jobs": [
-      {
-        "title": "Founder's Associate (Working Student, German-Speaking)",
-        "company": "enmit",
-        "region": "International/Remote",
-        "score": 6,
-        "url": "https://www.arbeitnow.com/jobs/companies/enmit/founders-associate-working-student-german-speaking-munich-66132",
-        "draft": null
-      },
-      {
-        "title": "Project Management (PMO) Intern / Working Student (All Genders)",
-        "company": "Skdse",
-        "region": "International/Remote",
-        "score": 5,
-        "url": "https://www.arbeitnow.com/jobs/companies/skdse/project-management-pmo-intern-working-student-all-genders-munich-bavaria-266682",
-        "draft": null
-      },
-      {
-        "title": "Category Management - Future Leaders Graduate Program",
-        "company": "Teampicnic",
-        "region": "International/Remote",
-        "score": 5,
-        "url": "https://www.arbeitnow.nl/jobs/companies/teampicnic/category-management-future-leaders-graduate-program-amsterdam-405857",
-        "draft": null
-      },
-      {
-        "title": "Agentic AI Developer",
-        "company": "Alliance IT",
-        "region": "International/Remote",
-        "score": 7,
-        "url": "https://www.adzuna.com/land/ad/6016269743?se=PAeJ_fj98RG1huv9FxMNRw&utm_medium=api&utm_source=6d5208d3&v=AC269AAA69D7FE9DCF92045DCF5E91039ABF5DC0",
-        "draft": null
-      },
-      {
-        "title": "Founder's Associate (Intern, German-Speaking)",
-        "company": "enmit",
-        "region": "International/Remote",
-        "score": 4,
-        "url": "https://www.arbeitnow.com/jobs/companies/enmit/founders-associate-intern-german-speaking-munich-389033",
         "draft": null
       }
     ],
