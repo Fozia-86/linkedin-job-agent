@@ -1,5 +1,27 @@
 [
   {
+    "timestamp": "2026-12-26 17:09 UTC",
+    "jobs": [
+      {
+        "title": "Intern - Machine Learning 12 months (m/f/d)",
+        "company": "Quantum-Systems GmbH",
+        "region": "International/Remote",
+        "score": 6,
+        "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/intern-machine-learning-12-months-gilching-262891",
+        "draft": null
+      },
+      {
+        "title": "Software Engineer, Full Stack - UK",
+        "company": "Ema",
+        "region": "International/Remote",
+        "score": 4,
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/ema/software-engineer-full-stack-uk-london-hybrid-189003",
+        "draft": null
+      }
+    ],
+    "connects": []
+  },
+  {
     "timestamp": "2026-12-26 10:53 UTC",
     "jobs": [
       {
@@ -262,52 +284,6 @@
         "region": "International/Remote",
         "score": 4,
         "url": "https://www.arbeitnow.com/jobs/companies/conmendo-gmbh/associate-transformation-frankfurt-am-main-367483",
-        "draft": null
-      }
-    ],
-    "connects": []
-  },
-  {
-    "timestamp": "2026-12-23 11:19 UTC",
-    "jobs": [
-      {
-        "title": "Backend Engineer - Execution & Insights",
-        "company": "Loftorbital",
-        "region": "International/Remote",
-        "score": 8,
-        "url": "https://www.arbeitnow.fr/jobs/companies/loftorbital/backend-engineer-execution-insights-toulouse-occitanie-300983",
-        "draft": null
-      },
-      {
-        "title": "Platform Engineering Intern",
-        "company": "Outsight",
-        "region": "International/Remote",
-        "score": 7,
-        "url": "https://www.arbeitnow.fr/jobs/companies/outsight/platform-engineering-intern-paris-400817",
-        "draft": null
-      },
-      {
-        "title": "Associate Counsel",
-        "company": "Fieldguide",
-        "region": "International/Remote",
-        "score": 6,
-        "url": "https://www.arbeitnow.com/jobs/companies/fieldguide/remote-associate-counsel-295071",
-        "draft": null
-      },
-      {
-        "title": "Cloud FinOps Engineering Intern",
-        "company": "Outsight",
-        "region": "International/Remote",
-        "score": 6,
-        "url": "https://www.arbeitnow.fr/jobs/companies/outsight/cloud-finops-engineering-intern-paris-133332",
-        "draft": null
-      },
-      {
-        "title": "Fullstack Developer (w/m/d)",
-        "company": "VITAS GmbH",
-        "region": "International/Remote",
-        "score": 5,
-        "url": "https://www.arbeitnow.com/jobs/companies/vitas-gmbh/fullstack-developer-nuremberg-454106",
         "draft": null
       }
     ],
