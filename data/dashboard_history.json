@@ -1,5 +1,43 @@
 [
   {
+    "timestamp": "2026-12-26 10:53 UTC",
+    "jobs": [
+      {
+        "title": "Graduate Partnership Executive",
+        "company": "Fosphamarketing",
+        "region": "International/Remote",
+        "score": 5,
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/fosphamarketing/graduate-partnership-executive-london-248173",
+        "draft": null
+      },
+      {
+        "title": "Experienced Data Engineer",
+        "company": "Backmarket",
+        "region": "International/Remote",
+        "score": 4,
+        "url": "https://www.arbeitnow.fr/jobs/companies/backmarket/experienced-data-engineer-paris-247755",
+        "draft": null
+      },
+      {
+        "title": "Sr. Specialist Solutions Architect",
+        "company": "databricks",
+        "region": "International/Remote",
+        "score": 4,
+        "url": "https://www.arbeitnow.ch/jobs/companies/databricks/sr-specialist-solutions-architect-zurich-55456",
+        "draft": null
+      },
+      {
+        "title": "GCP Cloud AI Architect",
+        "company": "Swanktek Inc",
+        "region": "International/Remote",
+        "score": 6,
+        "url": "https://www.adzuna.com/land/ad/6007345510?se=1qXKixoB8hGZnYC8_vYgJA&utm_medium=api&utm_source=6d5208d3&v=D29A48F60590CAF6197BE4EE7C2E7EEFFF103048",
+        "draft": null
+      }
+    ],
+    "connects": []
+  },
+  {
     "timestamp": "2026-12-25 18:07 UTC",
     "jobs": [
       {
@@ -270,52 +308,6 @@
         "region": "International/Remote",
         "score": 5,
         "url": "https://www.arbeitnow.com/jobs/companies/vitas-gmbh/fullstack-developer-nuremberg-454106",
-        "draft": null
-      }
-    ],
-    "connects": []
-  },
-  {
-    "timestamp": "2026-12-22 18:32 UTC",
-    "jobs": [
-      {
-        "title": "Commercial Legal Intern",
-        "company": "Ledger",
-        "region": "International/Remote",
-        "score": 5,
-        "url": "https://www.arbeitnow.fr/jobs/companies/ledger/commercial-legal-intern-paris-441110",
-        "draft": null
-      },
-      {
-        "title": "Frontend Engineer",
-        "company": "Airalo",
-        "region": "International/Remote",
-        "score": 4,
-        "url": "https://remoteOK.com/remote-jobs/remote-frontend-engineer-airalo-1139369",
-        "draft": null
-      },
-      {
-        "title": "Founders Associate CPO Office",
-        "company": "SPiNE GmbH",
-        "region": "International/Remote",
-        "score": 4,
-        "url": "https://www.arbeitnow.com/jobs/companies/spine-gmbh/founders-associate-cpo-office-munich-176061",
-        "draft": null
-      },
-      {
-        "title": "Sales Associate",
-        "company": "Humaans",
-        "region": "International/Remote",
-        "score": 4,
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/humaans/sales-associate-london-66487",
-        "draft": null
-      },
-      {
-        "title": "Customer Care Operations Intern (EN & FR Speaker)",
-        "company": "MakiPeople",
-        "region": "International/Remote",
-        "score": 4,
-        "url": "https://www.arbeitnow.fr/jobs/companies/makipeople/customer-care-operations-intern-en-fr-speaker-paris-240244",
         "draft": null
       }
     ],
