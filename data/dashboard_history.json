@@ -1,5 +1,27 @@
 [
   {
+    "timestamp": "2026-12-27 17:39 UTC",
+    "jobs": [
+      {
+        "title": "(Junior) Growth Associate",
+        "company": "Ostrom",
+        "region": "International/Remote",
+        "score": 6,
+        "url": "https://www.arbeitnow.com/jobs/companies/ostrom/junior-growth-associate-berlin-418509",
+        "draft": null
+      },
+      {
+        "title": "Software Engineer Intern, Infrastructure",
+        "company": "Talos Trading",
+        "region": "International/Remote",
+        "score": 4,
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/talos-trading/software-engineer-intern-infrastructure-london-213061",
+        "draft": null
+      }
+    ],
+    "connects": []
+  },
+  {
     "timestamp": "2026-12-27 11:01 UTC",
     "jobs": [
       {
@@ -238,52 +260,6 @@
         "region": "International/Remote",
         "score": 5,
         "url": "https://www.arbeitnow.ch/jobs/companies/philos-partners-ltd/junior-analyst-trading-best-execution-zurich-481404",
-        "draft": null
-      }
-    ],
-    "connects": []
-  },
-  {
-    "timestamp": "2026-12-24 11:18 UTC",
-    "jobs": [
-      {
-        "title": "Forward Deployed Engineer \u2013 Google Cloud & Gemini Enterprise",
-        "company": "SFEIR",
-        "region": "International/Remote",
-        "score": 14,
-        "url": "https://www.arbeitnow.fr/jobs/companies/sfeir/forward-deployed-engineer-google-cloud-gemini-enterprise-paris-478574",
-        "draft": null
-      },
-      {
-        "title": "Forward Deployed Engineer \u2013 Agentic AI",
-        "company": "SFEIR",
-        "region": "International/Remote",
-        "score": 7,
-        "url": "https://www.arbeitnow.fr/jobs/companies/sfeir/forward-deployed-engineer-agentic-ai-paris-306700",
-        "draft": null
-      },
-      {
-        "title": "Backend Engineer (Junior-Mid Level)",
-        "company": "Clearscoretechnologylimited",
-        "region": "International/Remote",
-        "score": 6,
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/clearscoretechnologylimited/backend-engineer-junior-mid-level-london-75333",
-        "draft": null
-      },
-      {
-        "title": "Senior Engineering Manager - Compliance",
-        "company": "Malt",
-        "region": "International/Remote",
-        "score": 6,
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/malt/senior-engineering-manager-compliance-london-270629",
-        "draft": null
-      },
-      {
-        "title": "AI Software Engineer (F/H/NB)",
-        "company": "SFEIR",
-        "region": "International/Remote",
-        "score": 6,
-        "url": "https://www.arbeitnow.fr/jobs/companies/sfeir/ai-software-engineer-b-bordeaux-777",
         "draft": null
       }
     ],
