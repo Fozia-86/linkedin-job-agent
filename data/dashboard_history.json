@@ -1,5 +1,35 @@
 [
   {
+    "timestamp": "2026-12-28 21:50 UTC",
+    "jobs": [
+      {
+        "title": "Staff Software Engineer",
+        "company": "Malt",
+        "region": "International/Remote",
+        "score": 4,
+        "url": "https://www.arbeitnow.fr/jobs/companies/malt/staff-software-engineer-paris-58295",
+        "draft": null
+      },
+      {
+        "title": "Software Engineering Intern",
+        "company": "Datadog",
+        "region": "International/Remote",
+        "score": 4,
+        "url": "https://www.arbeitnow.fr/jobs/companies/datadog/software-engineering-intern-paris-483815",
+        "draft": null
+      },
+      {
+        "title": "Cloud Engineer - Fully Remote | Upto $85/hr",
+        "company": "Mercor",
+        "region": "International/Remote",
+        "score": 5,
+        "url": "https://www.adzuna.ca/land/ad/6006201303?se=vpMnrwgD8hG9T98GgRMdPQ&utm_medium=api&utm_source=6d5208d3&v=5247C0DBB6978EA972952363F3460304EDBF1094",
+        "draft": null
+      }
+    ],
+    "connects": []
+  },
+  {
     "timestamp": "2026-12-28 12:55 UTC",
     "jobs": [
       {
@@ -214,52 +244,6 @@
         "region": "International/Remote",
         "score": 4,
         "url": "https://www.arbeitnow.com/jobs/companies/lio/growth-associate-intern-all-genders-munich-340220",
-        "draft": null
-      }
-    ],
-    "connects": []
-  },
-  {
-    "timestamp": "2026-12-25 11:25 UTC",
-    "jobs": [
-      {
-        "title": "Junior Data Analyst",
-        "company": "Careerstrengo",
-        "region": "International/Remote",
-        "score": 6,
-        "url": "https://www.arbeitnow.nl/jobs/companies/careerstrengo/junior-data-analyst-utrecht-282789",
-        "draft": null
-      },
-      {
-        "title": "Associate Systems Admin",
-        "company": "Unisys",
-        "region": "International/Remote",
-        "score": 5,
-        "url": "https://remoteOK.com/remote-jobs/remote-associate-systems-admin-unisys-1139481",
-        "draft": null
-      },
-      {
-        "title": "Customer Success Internship",
-        "company": "Andercore",
-        "region": "International/Remote",
-        "score": 5,
-        "url": "https://www.arbeitnow.com/jobs/companies/andercore/customer-success-internship-berlin-334019",
-        "draft": null
-      },
-      {
-        "title": "VP Engineering",
-        "company": "Lemrock",
-        "region": "International/Remote",
-        "score": 5,
-        "url": "https://www.arbeitnow.fr/jobs/companies/lemrock/vp-engineering-paris-63387",
-        "draft": null
-      },
-      {
-        "title": "Sales Engineer, FR",
-        "company": "Coalesce",
-        "region": "International/Remote",
-        "score": 5,
-        "url": "https://www.arbeitnow.fr/jobs/companies/coalesce/sales-engineer-fr-paris-462145",
         "draft": null
       }
     ],
