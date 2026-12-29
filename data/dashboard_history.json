@@ -1,5 +1,51 @@
 [
   {
+    "timestamp": "2026-12-29 12:12 UTC",
+    "jobs": [
+      {
+        "title": "Deal Strategy Associate, EMEA",
+        "company": "Profound",
+        "region": "International/Remote",
+        "score": 6,
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/profound/deal-strategy-associate-emea-london-110590",
+        "draft": null
+      },
+      {
+        "title": "Cloud Engineer (m/w/d)",
+        "company": "Rewire",
+        "region": "International/Remote",
+        "score": 5,
+        "url": "https://www.arbeitnow.com/jobs/companies/rewire/cloud-engineer-heidelberg-174485",
+        "draft": null
+      },
+      {
+        "title": "Agentic AI Developer",
+        "company": "Alliance IT",
+        "region": "International/Remote",
+        "score": 7,
+        "url": "https://www.adzuna.com/land/ad/6016269443?se=4laEKYED8hGQ2ZTgU6SmQQ&utm_medium=api&utm_source=6d5208d3&v=C44B8A2BA6A71912CB3B70C586E31D8883499A4D",
+        "draft": null
+      },
+      {
+        "title": "Intern Strategic Projects & Business Operations (w/m/d)",
+        "company": "Enpal",
+        "region": "International/Remote",
+        "score": 4,
+        "url": "https://www.arbeitnow.com/jobs/companies/enpal/intern-strategic-projects-business-operations-berlin-250937",
+        "draft": null
+      },
+      {
+        "title": "Intern \u2013 Automation, AI & Data Analytics (w/m/d)",
+        "company": "Enpal",
+        "region": "International/Remote",
+        "score": 4,
+        "url": "https://www.arbeitnow.com/jobs/companies/enpal/intern-automation-ai-data-analytics-berlin-400764",
+        "draft": null
+      }
+    ],
+    "connects": []
+  },
+  {
     "timestamp": "2026-12-28 21:50 UTC",
     "jobs": [
       {
@@ -198,52 +244,6 @@
         "region": "International/Remote",
         "score": 6,
         "url": "https://www.adzuna.com/land/ad/6007345510?se=1qXKixoB8hGZnYC8_vYgJA&utm_medium=api&utm_source=6d5208d3&v=D29A48F60590CAF6197BE4EE7C2E7EEFFF103048",
-        "draft": null
-      }
-    ],
-    "connects": []
-  },
-  {
-    "timestamp": "2026-12-25 18:07 UTC",
-    "jobs": [
-      {
-        "title": "Founder Associate Intern (AI-First Startup)",
-        "company": "HeyEla AI AG",
-        "region": "International/Remote",
-        "score": 6,
-        "url": "https://www.arbeitnow.ch/jobs/companies/heyela-ai-ag/founder-associate-intern-ai-first-startup-zurich-432965",
-        "draft": null
-      },
-      {
-        "title": "Copywriter | German | Junior",
-        "company": "Nord Security",
-        "region": "International/Remote",
-        "score": 5,
-        "url": "https://www.arbeitnow.com/jobs/companies/nord-security/copywriter-german-junior-berlin-483984",
-        "draft": null
-      },
-      {
-        "title": "Founder Associate (m/w/d) \u2013 rechte Hand des Gr\u00fcnders",
-        "company": "EuBiA",
-        "region": "International/Remote",
-        "score": 4,
-        "url": "https://www.arbeitnow.com/jobs/companies/eubia/founder-associate-rechte-hand-des-grunders-dusseldorf-2532",
-        "draft": null
-      },
-      {
-        "title": "(Junior) UX/UI Designer (m/w/d)",
-        "company": "ABRIO GmbH",
-        "region": "International/Remote",
-        "score": 4,
-        "url": "https://www.arbeitnow.com/jobs/companies/abrio-gmbh/junior-ux-ui-designer-frankfurt-84620",
-        "draft": null
-      },
-      {
-        "title": "Growth Associate Intern (all genders)",
-        "company": "Lio",
-        "region": "International/Remote",
-        "score": 4,
-        "url": "https://www.arbeitnow.com/jobs/companies/lio/growth-associate-intern-all-genders-munich-340220",
         "draft": null
       }
     ],
