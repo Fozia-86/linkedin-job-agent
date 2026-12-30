@@ -1,5 +1,51 @@
 [
   {
+    "timestamp": "2026-12-30 23:26 UTC",
+    "jobs": [
+      {
+        "title": "GCP Gemini AI Developer",
+        "company": "CoSourcing Partners",
+        "region": "International/Remote",
+        "score": 8,
+        "url": "https://www.adzuna.com/details/5805802547?utm_medium=api&utm_source=6d5208d3",
+        "draft": null
+      },
+      {
+        "title": "Performance Marketing & AI Automation Intern",
+        "company": "Creative Clicks B.V.",
+        "region": "International/Remote",
+        "score": 5,
+        "url": "https://www.arbeitnow.nl/jobs/companies/creative-clicks-bv/performance-marketing-ai-automation-intern-amsterdam-119003",
+        "draft": null
+      },
+      {
+        "title": "Werkstudent Junior Financieel Controller",
+        "company": "Northwave Cyber Security",
+        "region": "International/Remote",
+        "score": 5,
+        "url": "https://www.arbeitnow.nl/jobs/companies/northwave-cyber-security/werkstudent-junior-financieel-controller-utrecht-269285",
+        "draft": null
+      },
+      {
+        "title": "Founding Software Engineer",
+        "company": "Neuroscale AI",
+        "region": "International/Remote",
+        "score": 4,
+        "url": "https://remoteOK.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578",
+        "draft": null
+      },
+      {
+        "title": "Junior HR Admin",
+        "company": "FENKA Robotics GmbH",
+        "region": "International/Remote",
+        "score": 4,
+        "url": "https://www.arbeitnow.com/jobs/companies/fenka-robotics-gmbh/junior-hr-admin-berlin-384048",
+        "draft": null
+      }
+    ],
+    "connects": []
+  },
+  {
     "timestamp": "2026-12-30 11:42 UTC",
     "jobs": [
       {
@@ -230,52 +276,6 @@
         "region": "International/Remote",
         "score": 4,
         "url": "https://www.arbeitnow.co.uk/jobs/companies/talos-trading/software-engineer-intern-infrastructure-london-213061",
-        "draft": null
-      }
-    ],
-    "connects": []
-  },
-  {
-    "timestamp": "2026-12-27 11:01 UTC",
-    "jobs": [
-      {
-        "title": "Professional Services Technical Operations Engineer- Agentic AI (Remote)",
-        "company": "CrowdStrike",
-        "region": "International/Remote",
-        "score": 5,
-        "url": "https://remoteOK.com/remote-jobs/remote-professional-services-technical-operations-engineer-agentic-ai-remote-crowdstrike-1139534",
-        "draft": null
-      },
-      {
-        "title": "Site Associate - Editions Bermondsey",
-        "company": "Deliveroo",
-        "region": "International/Remote",
-        "score": 5,
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/site-associate-editions-bermondsey-london-61763",
-        "draft": null
-      },
-      {
-        "title": "Head of Product Engineering",
-        "company": "Secfix",
-        "region": "International/Remote",
-        "score": 4,
-        "url": "https://www.arbeitnow.com/jobs/companies/secfix/head-of-product-engineering-munich-58472",
-        "draft": null
-      },
-      {
-        "title": "People Ops Intern",
-        "company": "Taktile",
-        "region": "International/Remote",
-        "score": 4,
-        "url": "https://www.arbeitnow.com/jobs/companies/taktile/people-ops-intern-berlin-429320",
-        "draft": null
-      },
-      {
-        "title": "Cloud and Platform Engineer",
-        "company": "SwissPeak Partners GmbH",
-        "region": "International/Remote",
-        "score": 4,
-        "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/cloud-and-platform-engineer-zurich-409680",
         "draft": null
       }
     ],
