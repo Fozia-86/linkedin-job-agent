@@ -1,5 +1,43 @@
 [
   {
+    "timestamp": "2026-12-31 19:16 UTC",
+    "jobs": [
+      {
+        "title": "Associate Systems Admin",
+        "company": "Unisys",
+        "region": "International/Remote",
+        "score": 5,
+        "url": "https://remoteOK.com/remote-jobs/remote-associate-systems-admin-unisys-1139481",
+        "draft": null
+      },
+      {
+        "title": "(MSc/PhD) AI Research Intern, LLMs, Causal Inference & Decision Making",
+        "company": "Prosus",
+        "region": "International/Remote",
+        "score": 5,
+        "url": "https://www.arbeitnow.nl/jobs/companies/prosus/msc-phd-ai-research-intern-llms-causal-inference-decision-making-amsterdam-235908",
+        "draft": null
+      },
+      {
+        "title": "Kubernetes - GCP",
+        "company": "Infosys",
+        "region": "International/Remote",
+        "score": 7,
+        "url": "https://www.adzuna.co.uk/jobs/details/5210486781?utm_medium=api&utm_source=6d5208d3",
+        "draft": null
+      },
+      {
+        "title": "DevOps Engineer (US Remote)",
+        "company": "Motorola Solutions",
+        "region": "International/Remote",
+        "score": 4,
+        "url": "https://remoteOK.com/remote-jobs/remote-devops-engineer-us-remote-motorola-solutions-1139601",
+        "draft": null
+      }
+    ],
+    "connects": []
+  },
+  {
     "timestamp": "2026-12-31 12:04 UTC",
     "jobs": [
       {
@@ -246,52 +284,6 @@
         "region": "International/Remote",
         "score": 5,
         "url": "https://www.adzuna.ca/land/ad/6006201303?se=vpMnrwgD8hG9T98GgRMdPQ&utm_medium=api&utm_source=6d5208d3&v=5247C0DBB6978EA972952363F3460304EDBF1094",
-        "draft": null
-      }
-    ],
-    "connects": []
-  },
-  {
-    "timestamp": "2026-12-28 12:55 UTC",
-    "jobs": [
-      {
-        "title": "Legal Operations Intern",
-        "company": "Hcompany",
-        "region": "International/Remote",
-        "score": 7,
-        "url": "https://www.arbeitnow.fr/jobs/companies/hcompany/legal-operations-intern-paris-104193",
-        "draft": null
-      },
-      {
-        "title": "Associate Systems Admin",
-        "company": "Unisys",
-        "region": "International/Remote",
-        "score": 5,
-        "url": "https://remoteOK.com/remote-jobs/remote-associate-systems-admin-unisys-1139481",
-        "draft": null
-      },
-      {
-        "title": "Graduate Partnership Executive",
-        "company": "Blenheimchalcot",
-        "region": "International/Remote",
-        "score": 5,
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/blenheimchalcot/graduate-partnership-executive-london-309114",
-        "draft": null
-      },
-      {
-        "title": "ML Engineer - Internship",
-        "company": "Alta Ares",
-        "region": "International/Remote",
-        "score": 5,
-        "url": "https://www.arbeitnow.fr/jobs/companies/alta-ares/ml-engineer-internship-paris-491049",
-        "draft": null
-      },
-      {
-        "title": "Founders Associate Growth Marketing, Praktikum (m/w/d)",
-        "company": "Fix Solutions GmbH (BidFix)",
-        "region": "International/Remote",
-        "score": 4,
-        "url": "https://www.arbeitnow.com/jobs/companies/fix-solutions-gmbh-bidfix/founders-associate-growth-marketing-praktikum-munich-283092",
         "draft": null
       }
     ],
