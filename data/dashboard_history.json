@@ -1,5 +1,51 @@
 [
   {
+    "timestamp": "2027-01-01 12:27 UTC",
+    "jobs": [
+      {
+        "title": "AI Strategy & Engineering Expert-Pool",
+        "company": "QuBit Consulting & Solutions AG",
+        "region": "International/Remote",
+        "score": 6,
+        "url": "https://www.arbeitnow.ch/jobs/companies/qubit-consulting-solutions-ag/ai-strategy-engineering-expert-pool-zug-zurich-luzern-bern-187215",
+        "draft": null
+      },
+      {
+        "title": "Software Engineering /Data and AI Engineering/ IT-Management Consultant (2026/27 Graduate) (m/f/d)",
+        "company": "Netlight",
+        "region": "International/Remote",
+        "score": 5,
+        "url": "https://www.arbeitnow.com/jobs/companies/netlight/software-engineering-data-and-ai-engineering-it-management-consultant-2026-27-graduate-hamburg-304537",
+        "draft": null
+      },
+      {
+        "title": "Senior Agents Platform Engineer (x/f/m)",
+        "company": "Doctolib",
+        "region": "International/Remote",
+        "score": 5,
+        "url": "https://www.arbeitnow.fr/jobs/companies/doctolib/senior-agents-platform-engineer-levallois-perret-295335",
+        "draft": null
+      },
+      {
+        "title": "Agentic AI Developer",
+        "company": "Alliance IT",
+        "region": "International/Remote",
+        "score": 7,
+        "url": "https://www.adzuna.com/land/ad/6016269443?se=jm4yrd4F8hGRdehcR2n-aA&utm_medium=api&utm_source=6d5208d3&v=C44B8A2BA6A71912CB3B70C586E31D8883499A4D",
+        "draft": null
+      },
+      {
+        "title": "Data Analytics Engineer (m/w/d)",
+        "company": "virtual7 GmbH",
+        "region": "International/Remote",
+        "score": 4,
+        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-data-analytics-engineer-bonn-237718",
+        "draft": null
+      }
+    ],
+    "connects": []
+  },
+  {
     "timestamp": "2026-12-31 19:16 UTC",
     "jobs": [
       {
@@ -254,36 +300,6 @@
         "region": "International/Remote",
         "score": 4,
         "url": "https://www.arbeitnow.com/jobs/companies/enpal/intern-automation-ai-data-analytics-berlin-400764",
-        "draft": null
-      }
-    ],
-    "connects": []
-  },
-  {
-    "timestamp": "2026-12-28 21:50 UTC",
-    "jobs": [
-      {
-        "title": "Staff Software Engineer",
-        "company": "Malt",
-        "region": "International/Remote",
-        "score": 4,
-        "url": "https://www.arbeitnow.fr/jobs/companies/malt/staff-software-engineer-paris-58295",
-        "draft": null
-      },
-      {
-        "title": "Software Engineering Intern",
-        "company": "Datadog",
-        "region": "International/Remote",
-        "score": 4,
-        "url": "https://www.arbeitnow.fr/jobs/companies/datadog/software-engineering-intern-paris-483815",
-        "draft": null
-      },
-      {
-        "title": "Cloud Engineer - Fully Remote | Upto $85/hr",
-        "company": "Mercor",
-        "region": "International/Remote",
-        "score": 5,
-        "url": "https://www.adzuna.ca/land/ad/6006201303?se=vpMnrwgD8hG9T98GgRMdPQ&utm_medium=api&utm_source=6d5208d3&v=5247C0DBB6978EA972952363F3460304EDBF1094",
         "draft": null
       }
     ],
